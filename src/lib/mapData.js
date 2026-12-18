@@ -11,24 +11,40 @@ async function loadGeoJSON(path) {
   return res.json()
 }
 
-// A ring whose points all share the same longitude or latitude has zero
-// area — geometrically degenerate. Both Virginia and Maryland's source data
-// carry one of these (a barrier-island sliver simplified down to a flat
-// line), and feeding it into d3-geo's path/clip pipeline produces a
-// full-canvas rectangle artifact instead of just silently doing nothing.
-// Stripping these out before rendering sidesteps that entirely.
+// A ring d3-geo cannot clip safely. Virginia and Maryland each ship one
+// barrier-island sliver that was simplified down to a perfectly horizontal
+// line (zero area, constant latitude). d3-geo's polygon clipper — the same
+// one geoOrthographic and the old Mercator map both use — turns that line
+// into a polygon covering the entire clip region. On the globe that is the
+// whole visible disc, and geoContains() reports the ring as containing every
+// other country. Whichever feature owns the ring (Virginia, drawn above
+// Maryland) then wins every hover and click, which is the "it snapped to
+// Virginia" bug. A collapsed speck such as North Korea's 4-point dot is
+// dropped too: it has no visible area and is one bad clip away from the
+// same failure.
 function ringIsDegenerate(ring) {
-  let minLon = Infinity, maxLon = -Infinity, minLat = Infinity, maxLat = -Infinity
-  for (const [lon, lat] of ring) {
+  if (!ring || ring.length < 4) return true
+  let minLon = Infinity
+  let maxLon = -Infinity
+  let minLat = Infinity
+  let maxLat = -Infinity
+  let area = 0
+  for (let i = 0; i < ring.length; i++) {
+    const [lon, lat] = ring[i]
+    if (!Number.isFinite(lon) || !Number.isFinite(lat)) return true
     if (lon < minLon) minLon = lon
     if (lon > maxLon) maxLon = lon
     if (lat < minLat) minLat = lat
     if (lat > maxLat) maxLat = lat
+    const [lon2, lat2] = ring[(i + 1) % ring.length]
+    area += lon * lat2 - lon2 * lat
   }
-  return minLon === maxLon || minLat === maxLat
+  if (minLon === maxLon || minLat === maxLat) return true
+  return Math.abs(area) / 2 < 1e-8
 }
 
 function sanitizeGeometry(geometry) {
+  if (!geometry) return geometry
   if (geometry.type === 'Polygon') {
     return { ...geometry, coordinates: geometry.coordinates.filter((ring) => !ringIsDegenerate(ring)) }
   }
@@ -37,19 +53,29 @@ function sanitizeGeometry(geometry) {
       ...geometry,
       coordinates: geometry.coordinates
         .map((rings) => rings.filter((ring) => !ringIsDegenerate(ring)))
-        .filter((rings) => rings.length > 0),
+        .filter((rings) => rings.length > 0 && rings[0].length >= 4),
     }
   }
   return geometry
 }
 
+function geometryIsDrawable(geometry) {
+  if (!geometry) return false
+  if (geometry.type === 'Polygon') {
+    return geometry.coordinates.length > 0 && geometry.coordinates[0].length >= 4
+  }
+  if (geometry.type === 'MultiPolygon') {
+    return geometry.coordinates.some((rings) => rings.length > 0 && rings[0].length >= 4)
+  }
+  return false
+}
+
 // Note: this used to also merge in a `lakes.min.geojson` layer (built by
 // scripts/prepare-lakes-data.mjs) so major landlocked lakes/seas picked up
-// their surrounding jurisdiction's color instead of showing plain "ocean".
-// Reverted after it aggravated a rendering-corruption bug in the old 3D
-// globe (react-globe.gl) — no longer relevant now that the map is a flat
-// SVG projection, but re-adding it wasn't asked for, so the data/script
-// just sit unused in the repo if it's ever worth revisiting.
+// their surrounding jurisdiction's color instead of showing plain water.
+// Reverted — the extra polygons aggravated the old react-globe.gl mesh
+// corruption, and on this orthographic globe the holes already read as
+// water. The data and script are still in the repo.
 export async function loadMapPolygons() {
   const [world, us, ca] = await Promise.all([
     loadGeoJSON('/data/world-countries.min.geojson'),
@@ -57,27 +83,34 @@ export async function loadMapPolygons() {
     loadGeoJSON('/data/canada-provinces.min.geojson'),
   ])
 
-  // Antarctica has no meaningful cannabis-law status and its geometry
-  // approaches -90° latitude, which breaks a Mercator projection's fitSize
-  // (Mercator's y-coordinate diverges toward the poles).
-  const worldFeatures = world.features
-    .filter((f) => f.properties.iso3 !== 'ATA')
-    .map((f) => {
-      const law = countryLaws[f.properties.iso3] ?? DEFAULT_COUNTRY_STATUS(f.properties.name)
-      return { ...f, geometry: sanitizeGeometry(f.geometry), properties: { ...f.properties, kind: 'country', ...law } }
-    })
+  const worldFeatures = world.features.map((f) => {
+    const law = countryLaws[f.properties.iso3] ?? DEFAULT_COUNTRY_STATUS(f.properties.name)
+    return {
+      ...f,
+      geometry: sanitizeGeometry(f.geometry),
+      properties: { ...f.properties, kind: 'country', ...law },
+    }
+  })
 
   const usFeatures = us.features.map((f) => {
     const law = usStateLaws[f.properties.name] ?? DEFAULT_COUNTRY_STATUS(f.properties.name)
-    return { ...f, geometry: sanitizeGeometry(f.geometry), properties: { ...f.properties, kind: 'us-state', ...law } }
+    return {
+      ...f,
+      geometry: sanitizeGeometry(f.geometry),
+      properties: { ...f.properties, kind: 'us-state', ...law },
+    }
   })
 
   const caFeatures = ca.features.map((f) => {
     const law = canadaProvinceLaws[f.properties.name] ?? DEFAULT_COUNTRY_STATUS(f.properties.name)
-    return { ...f, geometry: sanitizeGeometry(f.geometry), properties: { ...f.properties, kind: 'ca-province', ...law } }
+    return {
+      ...f,
+      geometry: sanitizeGeometry(f.geometry),
+      properties: { ...f.properties, kind: 'ca-province', ...law },
+    }
   })
 
-  return [...worldFeatures, ...usFeatures, ...caFeatures]
+  return [...worldFeatures, ...usFeatures, ...caFeatures].filter((f) => geometryIsDrawable(f.geometry))
 }
 
 export function colorForStatus(status) {
