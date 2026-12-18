@@ -38,6 +38,12 @@ export const allNavLinks = [
 
 export const AMAZON_TAG = 'mrgrowurown-20'
 
+// Amazon Associates is paused until elevatedmasses.com has real traffic.
+// Set this to true after the Associates account is active again.
+// Stored product URLs stay in gear.js / kits.js either way.
+// Empty strings and URLs containing "PLACEHOLDER" stay hidden even after this is true.
+export const SHOW_AFFILIATE_LINKS = false
+
 // Helper to append the Amazon Associates tag to any amazon.com product URL.
 export function amazonLink(url) {
   try {
@@ -49,9 +55,28 @@ export function amazonLink(url) {
   }
 }
 
-// Use for any affiliate link. amzn.to short links already carry the tag, so
-// pass them through untouched; full amazon.com URLs get the tag appended.
+// A real http(s) product or partner URL. Blank values and PLACEHOLDER slots are not.
+export function isRealAffiliateUrl(url) {
+  if (typeof url !== 'string') return false
+  const trimmed = url.trim()
+  if (!trimmed || /placeholder/i.test(trimmed)) return false
+  try {
+    const parsed = new URL(trimmed)
+    return parsed.protocol === 'http:' || parsed.protocol === 'https:'
+  } catch {
+    return false
+  }
+}
+
+// Href to render, or null when the link should stay off the page.
+// Amazon Associates links (amzn.to and amazon.com) also require SHOW_AFFILIATE_LINKS.
+// Other real partner URLs, such as a live seed-bank link, pass through unchanged.
 export function affiliateHref(url) {
-  if (/amzn\.to/i.test(url)) return url
-  return amazonLink(url)
+  if (!isRealAffiliateUrl(url)) return null
+  const trimmed = url.trim()
+  const amazon = /amzn\.to|amazon\./i.test(trimmed)
+  if (amazon && !SHOW_AFFILIATE_LINKS) return null
+  if (/amzn\.to/i.test(trimmed)) return trimmed
+  if (/amazon\./i.test(trimmed)) return amazonLink(trimmed)
+  return trimmed
 }

@@ -1,6 +1,7 @@
 // Individually browsable gear products (Amazon affiliate). This is the single
 // source of truth — the Gear page grid AND the weekly link checker
 // (scripts/check-affiliate-links.mjs) both read from here.
+// Shop buttons stay hidden while SHOW_AFFILIATE_LINKS is false in src/lib/nav.js.
 
 export const gearCategories = [
   'All', 'Grow Tents', 'Grow Lights', 'Ventilation', 'Nutrients', 'Meters & Testers', 'Pots & Media',

@@ -124,13 +124,13 @@ export default function Terms() {
 
         <LegalSection id="affiliates" title="Affiliate disclosure">
           <p>
-            Some links on <Link to="/gear" className="text-green hover:underline">/gear</Link> and{' '}
-            <Link to="/seeds" className="text-green hover:underline">/seeds</Link>, including Amazon
-            Associates links, are affiliate links. If you buy through one of those links, Elevated
-            Masses may earn a commission at no extra cost to you.
+            Some links on <Link to="/seeds" className="text-green hover:underline">/seeds</Link> are
+            affiliate links. <Link to="/gear" className="text-green hover:underline">/gear</Link> may
+            also include Amazon Associates links when that program is active. If you buy through an
+            affiliate link, Elevated Masses may earn a commission at no extra cost to you.
           </p>
           <p>
-            We link to gear and seed companies we think are useful for indoor and hydroponic
+            We recommend gear and seed companies we think are useful for indoor and hydroponic
             growing. An affiliate relationship does not mean the other company endorses Elevated
             Masses. Prices, availability, and product details are set by the seller, and a purchase
             is a transaction between you and that seller.

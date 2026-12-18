@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Instagram, Youtube, Mail, Leaf, Loader2 } from 'lucide-react'
 import { TikTokIcon } from './icons.jsx'
 import { supabase } from '../lib/supabase.js'
+import { SHOW_AFFILIATE_LINKS } from '../lib/nav.js'
 
 const columns = [
   {
@@ -185,7 +186,11 @@ export default function Footer() {
           <div className="flex items-center gap-5">
             <Link to="/privacy" className="hover:text-fg">Privacy</Link>
             <Link to="/terms" className="hover:text-fg">Terms</Link>
-            <span className="text-muted/50">Affiliate disclosure on Gear &amp; Seeds pages</span>
+            {SHOW_AFFILIATE_LINKS ? (
+              <span className="text-muted/50">Affiliate disclosure on Gear &amp; Seeds pages</span>
+            ) : (
+              <span className="text-muted/50">Affiliate disclosure on the Seeds page</span>
+            )}
           </div>
         </div>
       </div>

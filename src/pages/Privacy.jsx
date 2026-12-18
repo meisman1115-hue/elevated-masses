@@ -133,8 +133,9 @@ export default function Privacy() {
             <LegalItem>
               <span className="font-600 text-fg">Amazon Associates and other retailers.</span> The{' '}
               <Link to="/gear" className="text-green hover:underline">Gear</Link> and{' '}
-              <Link to="/seeds" className="text-green hover:underline">Seeds</Link> pages include
-              links to external retailers, including Amazon Associates links. If you follow a link,
+              <Link to="/seeds" className="text-green hover:underline">Seeds</Link> pages may include
+              links to external retailers, including Amazon Associates links when that program is
+              active. If you follow a link,
               that site collects information under its own privacy policy — for example,{' '}
               <a href="https://www.amazon.com/privacy" target="_blank" rel="noopener noreferrer" className="text-green hover:underline">
                 Amazon’s privacy notice
