@@ -4,13 +4,14 @@ import {
   MessageSquare, Users, Flame, Search, Plus, Loader2, AlertCircle,
 } from 'lucide-react'
 import { PageHeader, StubNote } from '../components/ui.jsx'
+import { ForumSuspendedNotice } from '../components/ForumModeration.jsx'
 import { useAuth } from '../context/AuthContext.jsx'
 import {
   forumCategories, categoryName, listThreads, getForumStats, timeAgo,
 } from '../lib/forumApi.js'
 
 export default function Forum() {
-  const { isConfigured, user, openAuthModal } = useAuth()
+  const { isConfigured, user, openAuthModal, isBanned, profileLoaded } = useAuth()
   const navigate = useNavigate()
   const [threads, setThreads] = useState([])
   const [stats, setStats] = useState({ members: 0, threads: 0 })
@@ -35,8 +36,11 @@ export default function Forum() {
     }
   }, [isConfigured, activeCat])
 
+  const canPost = Boolean(user) && profileLoaded && !isBanned
+
   function handleStart() {
     if (!user) return openAuthModal()
+    if (!canPost) return
     navigate('/forum/new')
   }
 
@@ -52,9 +56,11 @@ export default function Forum() {
         description="Ask questions, share builds, troubleshoot together — with growers who've been where you are."
       >
         <div className="flex flex-wrap gap-3">
-          <button type="button" onClick={handleStart} className="btn-primary">
-            <Plus size={16} /> Start a thread
-          </button>
+          {(!user || canPost) && (
+            <button type="button" onClick={handleStart} className="btn-primary">
+              <Plus size={16} /> Start a thread
+            </button>
+          )}
           {isConfigured && !user && (
             <button type="button" onClick={openAuthModal} className="btn-ghost">Sign in</button>
           )}
@@ -62,6 +68,10 @@ export default function Forum() {
       </PageHeader>
 
       <div className="container-em py-12">
+        {user && profileLoaded && isBanned && (
+          <ForumSuspendedNotice className="mb-8" />
+        )}
+
         {!isConfigured && (
           <StubNote>
             The forum backend isn't connected yet. Once Supabase is set up (accounts + database), this page
@@ -155,9 +165,11 @@ export default function Forum() {
                 <MessageSquare size={28} className="mx-auto text-muted" />
                 <p className="mt-4 font-600 text-fg">No threads yet</p>
                 <p className="mt-1 text-sm text-muted">Be the first to start a discussion here.</p>
-                <button type="button" onClick={handleStart} className="btn-primary mt-5">
-                  <Plus size={16} /> Start a thread
-                </button>
+                {(!user || canPost) && (
+                  <button type="button" onClick={handleStart} className="btn-primary mt-5">
+                    <Plus size={16} /> Start a thread
+                  </button>
+                )}
               </div>
             )}
 

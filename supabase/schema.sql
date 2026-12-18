@@ -1,5 +1,10 @@
 -- Elevated Masses — forum + accounts schema
 -- Run this once in your Supabase project: Dashboard > SQL Editor > New query > paste > Run.
+--
+-- Forum moderation (profile bans, post status, forum_reports, and the updated
+-- RLS policies) is already applied on the live project. It is documented in
+-- supabase/migrations/20261218115727_add_forum_moderation.sql and is not
+-- repeated here, so re-running this file does not drop or rewrite those objects.
 
 -- ---------------------------------------------------------------------------
 -- Profiles: one row per user, holds the public username.

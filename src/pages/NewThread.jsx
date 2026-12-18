@@ -2,16 +2,18 @@ import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { ArrowLeft, Loader2, Send } from 'lucide-react'
 import { useAuth } from '../context/AuthContext.jsx'
-import { forumCategories, createThread } from '../lib/forumApi.js'
+import { ForumSuspendedNotice } from '../components/ForumModeration.jsx'
+import { forumCategories, createThread, isSuspendedForumError } from '../lib/forumApi.js'
 
 export default function NewThread() {
-  const { user, isConfigured, openAuthModal } = useAuth()
+  const { user, isConfigured, openAuthModal, isBanned, profileLoaded } = useAuth()
   const navigate = useNavigate()
   const [category, setCategory] = useState(forumCategories[0].key)
   const [title, setTitle] = useState('')
   const [body, setBody] = useState('')
   const [posting, setPosting] = useState(false)
   const [error, setError] = useState('')
+  const [writeBlocked, setWriteBlocked] = useState(false)
 
   // Prompt sign-in if not authenticated.
   useEffect(() => {
@@ -21,6 +23,7 @@ export default function NewThread() {
   async function handleSubmit(e) {
     e.preventDefault()
     if (!user) return openAuthModal()
+    if (isBanned || writeBlocked) return
     if (title.trim().length < 3) {
       setError('Give your thread a title (at least 3 characters).')
       return
@@ -36,6 +39,7 @@ export default function NewThread() {
       })
       navigate(`/forum/${id}`)
     } catch (err) {
+      if (isSuspendedForumError(err)) setWriteBlocked(true)
       setError(err.message ?? 'Could not create the thread.')
       setPosting(false)
     }
@@ -47,6 +51,26 @@ export default function NewThread() {
         <h1 className="text-xl font-700 text-fg">Sign in to start a thread</h1>
         <p className="mt-2 text-muted">You need an account to post in the forum.</p>
         <button type="button" onClick={openAuthModal} className="btn-primary mt-6">Sign in</button>
+      </div>
+    )
+  }
+
+  if (user && !profileLoaded) {
+    return (
+      <div className="container-em flex items-center justify-center gap-2 py-32 text-muted">
+        <Loader2 size={18} className="animate-spin" /> Checking your account…
+      </div>
+    )
+  }
+
+  if (user && (isBanned || writeBlocked)) {
+    return (
+      <div className="container-em max-w-2xl py-12">
+        <Link to="/forum" className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-green">
+          <ArrowLeft size={15} /> Back to forum
+        </Link>
+        <h1 className="mt-6 text-3xl font-700 text-fg">Start a thread</h1>
+        <ForumSuspendedNotice className="mt-6" />
       </div>
     )
   }

@@ -11,6 +11,7 @@ const columns = [
       { label: 'Recipes', to: '/recipes' },
       { label: 'Legal Map', to: '/legal-map' },
       { label: 'Downloads', to: '/downloads' },
+      { label: 'Forum', to: '/forum' },
     ],
   },
   {
