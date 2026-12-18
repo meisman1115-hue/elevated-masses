@@ -101,7 +101,7 @@ export default function AuthModal({ open, onClose }) {
             </div>
             <p className="mt-2 text-sm text-muted">
               {mode === 'signin'
-                ? 'Sign in to post in the forum and submit plants.'
+                ? 'Sign in to post in the forum.'
                 : 'Create a free account to start posting.'}
             </p>
 

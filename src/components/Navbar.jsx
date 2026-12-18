@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { NavLink, Link, useLocation } from 'react-router-dom'
-import { Menu, X, Sprout, LogOut, User, ChevronDown } from 'lucide-react'
+import { Menu, X, LogOut, User, ChevronDown } from 'lucide-react'
 import { navGroups, navSingles } from '../lib/nav.js'
 import { useAuth } from '../context/AuthContext.jsx'
 
@@ -124,12 +124,7 @@ export default function Navbar() {
             <button type="button" onClick={openAuthModal} className="hidden btn-ghost md:inline-flex">
               Sign in
             </button>
-          ) : (
-            <Link to="/plant-ai" className="hidden btn-primary md:inline-flex">
-              <Sprout size={16} aria-hidden="true" />
-              Diagnose a plant
-            </Link>
-          )}
+          ) : null}
 
           <button
             type="button"
