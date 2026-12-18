@@ -5,8 +5,10 @@
 // and then spends the remaining budget upgrading categories, cheapest upgrade
 // first, so the kit scales smoothly with budget.
 //
-// TODO: replace names/prices/urls with real Amazon products. Prices here are
-// placeholders so the calculator works until then.
+// TODO: replace remaining PLACEHOLDER urls with real Amazon products. Prices here
+// are estimates so the calculator works until then. Shop buttons stay hidden while
+// SHOW_AFFILIATE_LINKS is false in src/lib/nav.js, and PLACEHOLDER urls stay hidden
+// even after that flag is turned back on.
 
 export const kitCategories = [
   {

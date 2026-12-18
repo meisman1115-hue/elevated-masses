@@ -29,8 +29,8 @@ npm run preview # preview that production build locally
 |------|-----|--------|
 | Home | `/` | Layout + placeholders |
 | Blog | `/blog` | Layout — ready for real posts |
-| Gear (Amazon affiliate) | `/gear` | Affiliate tag wired: `mrgrowurown-20` |
-| Seeds | `/seeds` | Layout — awaiting affiliate partners |
+| Gear | `/gear` | Recommendations stay up. Amazon shop links are hidden until `SHOW_AFFILIATE_LINKS` is turned back on (`mrgrowurown-20`) |
+| Seeds | `/seeds` | FastBuds partner link is live. Empty / “Link coming soon” slots stay hidden |
 | Events | `/events` | Layout + placeholder events |
 | Forum | `/forum` | Live once Supabase is connected (accounts + threads + replies) |
 | About | `/about` | Placeholder copy |
@@ -68,6 +68,18 @@ so the client does not chain `.select()` after `.insert()`. A duplicate
 newsletter email (`23505`) is shown as "You're already subscribed!". The schema
 already applied on the live project (version `20261218153910`) is documented in
 [`supabase/migrations/20261218154000_add_newsletter_and_contact.sql`](supabase/migrations/20261218154000_add_newsletter_and_contact.sql).
+
+## Affiliate links
+
+Amazon Associates is paused until the site has real traffic. Product names, kit prices, and seed write-ups stay on the pages. Amazon shop buttons, placeholder product links, and “Link coming soon” buttons stay off.
+
+To turn Amazon links back on after the Associates account is active again:
+
+1. Set `SHOW_AFFILIATE_LINKS` to `true` in [`src/lib/nav.js`](src/lib/nav.js).
+2. Leave that flag as the only switch. Real `amzn.to` and `amazon.com` URLs in [`src/lib/gear.js`](src/lib/gear.js) and [`src/lib/kits.js`](src/lib/kits.js) render again, with the `mrgrowurown-20` tag added to full Amazon URLs.
+3. URLs that are empty or contain `PLACEHOLDER` stay hidden until they are replaced with a real product link. The Gear disclosure banner comes back once that page is showing an Amazon link again. The Seeds banner stays while a real partner URL (FastBuds today) is on the page. The footer note switches back to “Affiliate disclosure on Gear & Seeds pages” with the same flag.
+
+Non-Amazon partner links with a real URL (the FastBuds seed link) are not gated by this flag.
 
 ## Amazon affiliate links — automatic weekly check
 

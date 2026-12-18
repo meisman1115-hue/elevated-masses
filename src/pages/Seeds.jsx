@@ -3,6 +3,7 @@ import { PageHeader, StubNote } from '../components/ui.jsx'
 import ContentBlocks from '../components/ContentBlocks.jsx'
 import { seedsGuideBlocks } from '../lib/seedsGuide.js'
 import { ExternalLink, Info, Leaf, Tag, Handshake } from 'lucide-react'
+import { affiliateHref } from '../lib/nav.js'
 
 const companies = [
   {
@@ -17,23 +18,32 @@ const companies = [
 ]
 
 export default function Seeds() {
+  const partners = companies.map((c) => ({ ...c, href: affiliateHref(c.url) }))
+  const affiliateLinksVisible = partners.some((c) => c.href)
+
   return (
     <>
       <PageHeader
-        eyebrow="Seeds · Affiliate partners"
+        eyebrow={affiliateLinksVisible ? 'Seeds · Affiliate partners' : 'Seeds'}
         title="Genetics worth growing"
-        description="Curated seed companies and varieties suited to indoor and hydroponic setups. We link you straight to the source."
+        description={
+          affiliateLinksVisible
+            ? 'Curated seed companies and varieties suited to indoor and hydroponic setups. We link you straight to the source.'
+            : 'Curated seed companies and varieties suited to indoor and hydroponic setups.'
+        }
       />
 
       <div className="container-em py-12">
-        <div className="flex items-start gap-3 rounded-xl border border-white/10 bg-surface/60 px-4 py-3 text-sm text-muted">
-          <Info size={18} className="mt-0.5 shrink-0 text-green" />
-          <p>
-            <span className="font-600 text-fg">Affiliate disclosure:</span> Some seed links are affiliate
-            links — Elevated Masses may earn a commission at no extra cost to you. Grow responsibly and
-            follow the laws in your area.
-          </p>
-        </div>
+        {affiliateLinksVisible && (
+          <div className="mb-8 flex items-start gap-3 rounded-xl border border-white/10 bg-surface/60 px-4 py-3 text-sm text-muted">
+            <Info size={18} className="mt-0.5 shrink-0 text-green" />
+            <p>
+              <span className="font-600 text-fg">Affiliate disclosure:</span> Some seed links are affiliate
+              links — Elevated Masses may earn a commission at no extra cost to you. Grow responsibly and
+              follow the laws in your area.
+            </p>
+          </div>
+        )}
 
         <StubNote>
           FastBuds is our live seed partner. Breeders looking to get featured can apply directly below.
@@ -42,7 +52,7 @@ export default function Seeds() {
         {/* Companies */}
         <h2 className="mt-12 text-2xl font-700 text-fg">Featured seed companies</h2>
         <div className="mt-6 grid gap-6 md:grid-cols-2">
-          {companies.map((c) => (
+          {partners.map((c) => (
             <div key={c.name} className="card-hover flex flex-col p-6">
               <div className="mb-5 flex aspect-[16/9] w-full items-center justify-center rounded-2xl border border-white/10 bg-surface2 p-8">
                 <img src={c.logo} alt={`${c.name} logo`} className="max-h-full max-w-full object-contain" />
@@ -55,7 +65,7 @@ export default function Seeds() {
               <h3 className="mt-3 text-lg font-600 text-fg">{c.name}</h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{c.blurb}</p>
 
-              {c.promoCode && (
+              {c.href && c.promoCode && (
                 <div className="mt-4 flex items-center justify-between gap-3 rounded-xl border border-green/30 bg-green/5 px-4 py-3">
                   <span className="flex items-center gap-2 text-sm text-fg">
                     <Tag size={15} className="text-green" /> {c.promoText}
@@ -64,19 +74,15 @@ export default function Seeds() {
                 </div>
               )}
 
-              {c.url ? (
+              {c.href && (
                 <a
-                  href={c.url}
+                  href={c.href}
                   target="_blank"
                   rel="nofollow sponsored noopener noreferrer"
                   className="btn-primary mt-5 w-full"
                 >
                   Shop {c.name} <ExternalLink size={15} />
                 </a>
-              ) : (
-                <button type="button" className="btn-ghost mt-5 w-full" disabled>
-                  Link coming soon <ExternalLink size={15} />
-                </button>
               )}
             </div>
           ))}
