@@ -98,7 +98,7 @@ export default function Footer() {
             {[
               { icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/mrgrowurown/' },
               { icon: TikTokIcon, label: 'TikTok', href: 'https://www.tiktok.com/@elevatedmasses' },
-              { icon: Youtube, label: 'YouTube', href: '#' },
+              { icon: Youtube, label: 'YouTube', href: 'https://www.youtube.com/@mrgrowurown' },
               { icon: Mail, label: 'Email', href: '/contact' },
             ].map(({ icon: Icon, label, href }) => {
               const external = href.startsWith('http')

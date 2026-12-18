@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PageHeader } from '../components/ui.jsx'
-import { Mail, Instagram, Send, Loader2 } from 'lucide-react'
+import { Mail, Instagram, Youtube, Send, Loader2 } from 'lucide-react'
 import { TikTokIcon } from '../components/icons.jsx'
 import { supabase } from '../lib/supabase.js'
 
@@ -9,6 +9,7 @@ const contactChannels = [
   { icon: Mail, title: 'Email', value: 'info@elevatedmasses.com', note: 'Best way to reach us', href: 'mailto:info@elevatedmasses.com' },
   { icon: Instagram, title: 'Instagram', value: '@mrgrowurown', note: 'Follow along', href: 'https://www.instagram.com/mrgrowurown/' },
   { icon: TikTokIcon, title: 'TikTok', value: '@elevatedmasses', note: 'Follow along', href: 'https://www.tiktok.com/@elevatedmasses' },
+  { icon: Youtube, title: 'YouTube', value: '@mrgrowurown', note: 'Follow along', href: 'https://www.youtube.com/@mrgrowurown' },
 ]
 
 const topics = [
