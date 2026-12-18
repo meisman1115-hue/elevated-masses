@@ -16,7 +16,6 @@ import RecipePost from './pages/RecipePost.jsx'
 import Tutorials from './pages/Tutorials.jsx'
 import TutorialPost from './pages/TutorialPost.jsx'
 import Downloads from './pages/Downloads.jsx'
-import PlantAI from './pages/PlantAI.jsx'
 import About from './pages/About.jsx'
 import Contact from './pages/Contact.jsx'
 import NotFound from './pages/NotFound.jsx'
@@ -50,7 +49,6 @@ export default function App() {
         <Route path="/tutorials" element={<Tutorials />} />
         <Route path="/tutorials/:slug" element={<TutorialPost />} />
         <Route path="/downloads" element={<Downloads />} />
-        <Route path="/plant-ai" element={<PlantAI />} />
         <Route
           path="/legal-map"
           element={

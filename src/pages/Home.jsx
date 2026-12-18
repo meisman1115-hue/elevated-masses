@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom'
 import {
   ArrowRight, Sprout, FileText, Wrench, ShoppingBag,
-  Leaf, BookOpen, Download, ScanLine,
+  Leaf, BookOpen, Download,
 } from 'lucide-react'
 import { SectionHeading } from '../components/ui.jsx'
-import { LeafMotif } from '../components/illustrations.jsx'
 import GrowGallery from '../components/GrowGallery.jsx'
 import { posts } from '../lib/posts.js'
 
@@ -12,11 +11,9 @@ const pillars = [
   { icon: FileText, title: 'Digital Blueprints', body: 'Downloadable hydroponic plans you can build at home — from a single bucket to a full vertical wall.' },
   { icon: Wrench, title: 'Build Guides', body: 'Step-by-step tutorials for DWC, NFT, ebb & flow and more, with parts lists and photos.' },
   { icon: ShoppingBag, title: 'Gear & Seeds', body: 'Hand-picked equipment and seed sources we actually trust, in one curated place.' },
-  { icon: ScanLine, title: 'AI Plant Diagnosis', body: 'Snap a photo of a struggling plant and get likely causes and fixes in seconds.' },
 ]
 
 const quickLinks = [
-  { icon: ScanLine, title: 'Plant AI', body: 'Snap a photo, get a diagnosis.', to: '/plant-ai', accent: true },
   { icon: BookOpen, title: 'Tutorials', body: 'Companion planting & more.', to: '/tutorials' },
   { icon: Download, title: 'Downloads', body: 'Blueprints & build guides.', to: '/downloads' },
   { icon: Leaf, title: 'Seeds', body: 'Genetics worth growing.', to: '/seeds' },
@@ -52,8 +49,8 @@ export default function Home() {
               Whether it's your first bucket or your fiftieth harvest — join the movement.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link to="/plant-ai" className="btn-primary">
-                Diagnose a plant <ArrowRight size={16} />
+              <Link to="/downloads" className="btn-primary">
+                Get the blueprints <ArrowRight size={16} />
               </Link>
               <Link to="/blog" className="btn-ghost">Read the blog</Link>
             </div>
@@ -72,7 +69,7 @@ export default function Home() {
           title="Everything you need to grow indoors"
           description="From the first blueprint to a thriving harvest — the tools, knowledge and people behind it."
         />
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {pillars.map(({ icon: Icon, title, body }) => (
             <div key={title} className="card-hover p-6">
               <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-green/10 text-green">
@@ -87,18 +84,14 @@ export default function Home() {
 
       {/* Quick links band */}
       <section className="container-em">
-        <div className="grid gap-4 rounded-3xl border border-white/10 bg-surface/50 p-4 sm:grid-cols-2 lg:grid-cols-4 sm:p-6">
-          {quickLinks.map(({ icon: Icon, title, body, to, accent }) => (
+        <div className="grid gap-4 rounded-3xl border border-white/10 bg-surface/50 p-4 sm:grid-cols-2 lg:grid-cols-3 sm:p-6">
+          {quickLinks.map(({ icon: Icon, title, body, to }) => (
             <Link
               key={title}
               to={to}
-              className={`group flex items-center gap-4 rounded-2xl border p-4 transition-all ${
-                accent
-                  ? 'border-purple/30 bg-purple/5 hover:border-purple/60 hover:shadow-glow-purple'
-                  : 'border-white/10 bg-bg/40 hover:border-green/40'
-              }`}
+              className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-bg/40 p-4 transition-all hover:border-green/40"
             >
-              <span className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${accent ? 'bg-purple/15 text-purple-soft' : 'bg-green/10 text-green'}`}>
+              <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green/10 text-green">
                 <Icon size={20} />
               </span>
               <span>
@@ -130,30 +123,6 @@ export default function Home() {
               </div>
             </Link>
           ))}
-        </div>
-      </section>
-
-      {/* Plant AI teaser */}
-      <section className="container-em pb-8">
-        <div className="relative overflow-hidden rounded-3xl border border-purple/25 bg-surface/60 p-8 sm:p-12">
-          <div
-            className="pointer-events-none absolute inset-0 opacity-90"
-            style={{ backgroundImage: 'radial-gradient(60% 120% at 100% 0%, rgba(168,85,247,0.22), transparent 60%)' }}
-          />
-          <div className="relative grid items-center gap-10 lg:grid-cols-2">
-            <div>
-              <span className="eyebrow text-purple-soft">Powered by community data</span>
-              <h2 className="mt-3 text-3xl font-700 text-fg sm:text-4xl">Something wrong with your plant?</h2>
-              <p className="mt-4 max-w-lg text-muted">
-                Upload a photo and describe the symptoms. Our plant-health AI — trained on
-                real issues submitted by growers like you — suggests likely causes and fixes.
-              </p>
-              <Link to="/plant-ai" className="btn-accent mt-6">
-                Try Plant AI <ArrowRight size={16} />
-              </Link>
-            </div>
-            <LeafMotif />
-          </div>
         </div>
       </section>
     </>

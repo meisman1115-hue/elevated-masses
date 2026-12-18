@@ -110,7 +110,7 @@ export default function BlogPost() {
 
         <div className="mt-12 rounded-2xl border border-purple/25 bg-surface/50 p-6 text-center">
           <p className="text-fg">Stuck on a plant problem?</p>
-          <Link to="/plant-ai" className="btn-accent mt-4">Try Plant AI <ArrowRight size={16} /></Link>
+          <Link to="/forum" className="btn-accent mt-4">Ask the forum <ArrowRight size={16} /></Link>
         </div>
       </div>
 

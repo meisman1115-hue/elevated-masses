@@ -82,7 +82,7 @@ export const posts = [
         'Change one thing at a time, then wait 3–5 days.',
         'Judge success by NEW growth — damaged old leaves rarely recover, and that\'s normal.',
       ] },
-      { type: 'p', text: 'Snap a photo before and after each change. Over a few grows you\'ll build a personal reference that beats any chart — and if you\'re stuck, that\'s exactly what our Plant AI and the forum are for.' },
+      { type: 'p', text: 'Snap a photo before and after each change. Over a few grows you\'ll build a personal reference that beats any chart — and if you\'re stuck, that\'s exactly what the forum is for.' },
     ],
   },
   {
