@@ -12,6 +12,7 @@ const columns = [
       { label: 'Plant AI', to: '/plant-ai' },
       { label: 'Legal Map', to: '/legal-map' },
       { label: 'Downloads', to: '/downloads' },
+      { label: 'Forum', to: '/forum' },
     ],
   },
   {

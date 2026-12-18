@@ -2,17 +2,21 @@ import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { ArrowLeft, Loader2, AlertCircle, User, Send, MessageSquare } from 'lucide-react'
 import { useAuth } from '../context/AuthContext.jsx'
-import { getThread, listReplies, createReply, categoryName, timeAgo } from '../lib/forumApi.js'
+import { ForumSuspendedNotice, ReportButton } from '../components/ForumModeration.jsx'
+import {
+  getThread, listReplies, createReply, categoryName, timeAgo, isSuspendedForumError,
+} from '../lib/forumApi.js'
 
 export default function ForumThread() {
   const { id } = useParams()
-  const { user, isConfigured, openAuthModal } = useAuth()
+  const { user, isConfigured, openAuthModal, isBanned, profileLoaded } = useAuth()
   const [thread, setThread] = useState(null)
   const [replies, setReplies] = useState([])
   const [state, setState] = useState('loading') // loading | ready | error
   const [body, setBody] = useState('')
   const [posting, setPosting] = useState(false)
   const [postError, setPostError] = useState('')
+  const [writeBlocked, setWriteBlocked] = useState(false)
 
   useEffect(() => {
     if (!isConfigured) {
@@ -37,6 +41,7 @@ export default function ForumThread() {
   async function handleReply(e) {
     e.preventDefault()
     if (!user) return openAuthModal()
+    if (isBanned || writeBlocked) return
     if (!body.trim()) return
     setPosting(true)
     setPostError('')
@@ -46,6 +51,7 @@ export default function ForumThread() {
       setReplies(r)
       setBody('')
     } catch (err) {
+      if (isSuspendedForumError(err)) setWriteBlocked(true)
       setPostError(err.message ?? 'Could not post your reply.')
     } finally {
       setPosting(false)
@@ -89,6 +95,9 @@ export default function ForumThread() {
           <span>{timeAgo(thread.created_at)}</span>
         </div>
         <p className="mt-5 whitespace-pre-wrap leading-relaxed text-muted">{thread.body}</p>
+        <div className="mt-4">
+          <ReportButton targetType="thread" targetId={thread.id} />
+        </div>
       </article>
 
       {/* Replies */}
@@ -105,6 +114,9 @@ export default function ForumThread() {
               <span>{timeAgo(r.created_at)}</span>
             </div>
             <p className="mt-3 whitespace-pre-wrap leading-relaxed text-muted">{r.body}</p>
+            <div className="mt-3">
+              <ReportButton targetType="reply" targetId={r.id} />
+            </div>
           </div>
         ))}
         {replies.length === 0 && (
@@ -116,7 +128,13 @@ export default function ForumThread() {
 
       {/* Reply form */}
       <div className="mt-8 rounded-2xl border border-white/10 bg-surface/50 p-6">
-        {user ? (
+        {user && !profileLoaded ? (
+          <div className="flex items-center gap-2 text-sm text-muted">
+            <Loader2 size={16} className="animate-spin" /> Checking your account…
+          </div>
+        ) : user && (isBanned || writeBlocked) ? (
+          <ForumSuspendedNotice />
+        ) : user ? (
           <form onSubmit={handleReply}>
             <label htmlFor="reply" className="mb-2 block text-sm font-600 text-fg">Add a reply</label>
             <textarea

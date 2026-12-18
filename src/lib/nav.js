@@ -20,13 +20,15 @@ export const navGroups = [
       { label: 'Downloads', to: '/downloads', desc: 'Blueprints & guides' },
     ],
   },
-  // Community (Forum, Events) is hidden from nav until real user accounts
-  // exist — the pages themselves still work at /forum and /events, just
-  // not linked from navigation. Re-add here when ready to launch it.
 ]
 
 // Standalone top-level links (no dropdown).
-export const navSingles = [{ label: 'About', to: '/about' }]
+// Events stays off the nav while /events is still placeholder content.
+// The route itself is unchanged.
+export const navSingles = [
+  { label: 'Forum', to: '/forum' },
+  { label: 'About', to: '/about' },
+]
 
 // Flat list of every primary destination (handy for the mobile menu fallback).
 export const allNavLinks = [
