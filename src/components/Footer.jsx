@@ -1,6 +1,8 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Instagram, Youtube, Mail, Leaf } from 'lucide-react'
+import { Instagram, Youtube, Mail, Leaf, Loader2 } from 'lucide-react'
 import { TikTokIcon } from './icons.jsx'
+import { supabase } from '../lib/supabase.js'
 
 const columns = [
   {
@@ -24,7 +26,63 @@ const columns = [
   },
 ]
 
+// Mirrors newsletter_subscribers.email: 5–254 chars and an @ that is not first.
+function isValidEmail(value) {
+  const email = value.trim()
+  const at = email.indexOf('@')
+  return email.length >= 5 && email.length <= 254 && at > 0 && !/\s/.test(email)
+}
+
 export default function Footer() {
+  const [email, setEmail] = useState('')
+  const [submitting, setSubmitting] = useState(false)
+  const [notice, setNotice] = useState(null)
+
+  async function handleSubmit(e) {
+    e.preventDefault()
+    if (submitting) return
+
+    const trimmed = email.trim()
+    if (!isValidEmail(trimmed)) {
+      setNotice({ tone: 'error', text: 'Enter a valid email address.' })
+      return
+    }
+    if (!supabase) {
+      setNotice({
+        tone: 'error',
+        text: "Newsletter signup isn't available right now. Please try again later.",
+      })
+      return
+    }
+
+    setSubmitting(true)
+    setNotice(null)
+    try {
+      // Do not chain .select(). Public roles have no SELECT policy, so asking
+      // PostgREST to return the new row fails even when the insert succeeds.
+      const { error } = await supabase.from('newsletter_subscribers').insert({
+        email: trimmed.toLowerCase(),
+        source: 'footer',
+      })
+
+      if (error?.code === '23505') {
+        setNotice({ tone: 'ok', text: "You're already subscribed!" })
+        return
+      }
+      if (error) {
+        setNotice({ tone: 'error', text: "We couldn't save that signup. Please try again." })
+        return
+      }
+
+      setEmail('')
+      setNotice({ tone: 'ok', text: "You're subscribed — watch for our monthly newsletter." })
+    } catch {
+      setNotice({ tone: 'error', text: "We couldn't save that signup. Please try again." })
+    } finally {
+      setSubmitting(false)
+    }
+  }
+
   return (
     <footer className="mt-24 border-t border-white/10 bg-surface/40">
       <div className="container-em grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1.4fr]">
@@ -78,20 +136,43 @@ export default function Footer() {
         <div>
           <h3 className="text-sm font-600 text-fg">Stay Elevated</h3>
           <p className="mt-4 text-sm text-muted">Get new blueprints, drops and events in your inbox.</p>
-          <form
-            className="mt-4 flex flex-col gap-2 sm:flex-row"
-            onSubmit={(e) => e.preventDefault()}
-          >
+          <form className="mt-4 flex flex-col gap-2 sm:flex-row" onSubmit={handleSubmit} noValidate>
             <label htmlFor="footer-email" className="sr-only">Email address</label>
             <input
               id="footer-email"
               type="email"
+              inputMode="email"
               autoComplete="email"
+              maxLength={254}
+              required
+              value={email}
+              onChange={(e) => {
+                setEmail(e.target.value)
+                if (notice) setNotice(null)
+              }}
+              disabled={submitting}
               placeholder="you@example.com"
-              className="min-h-[44px] flex-1 rounded-full border border-white/10 bg-bg px-4 text-sm text-fg placeholder:text-muted/60 focus:border-green/60 focus:outline-none"
+              aria-invalid={notice?.tone === 'error'}
+              aria-describedby={notice ? 'footer-email-notice' : undefined}
+              className="min-h-[44px] flex-1 rounded-full border border-white/10 bg-bg px-4 text-sm text-fg placeholder:text-muted/60 focus:border-green/60 focus:outline-none disabled:opacity-60"
             />
-            <button type="submit" className="btn-primary">Subscribe</button>
+            <button
+              type="submit"
+              className="btn-primary disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:shadow-none"
+              disabled={submitting}
+            >
+              {submitting ? <><Loader2 size={16} className="animate-spin" /> Subscribing…</> : 'Subscribe'}
+            </button>
           </form>
+          {notice && (
+            <p
+              id="footer-email-notice"
+              role={notice.tone === 'error' ? 'alert' : 'status'}
+              className={`mt-3 text-sm ${notice.tone === 'error' ? 'text-red-300' : 'text-green'}`}
+            >
+              {notice.text}
+            </p>
+          )}
           <p className="mt-3 flex items-center gap-1.5 text-xs text-muted/70">
             <Leaf size={13} /> No spam. Unsubscribe anytime.
           </p>

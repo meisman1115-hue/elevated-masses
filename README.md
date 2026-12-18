@@ -48,16 +48,26 @@ connected, the site runs in a graceful "demo" mode. To go live:
    `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
 4. In Supabase, open **SQL Editor → New query**, paste the contents of
    [`supabase/schema.sql`](supabase/schema.sql), and click **Run**. This creates the
-   profiles / threads / replies tables with security policies.
+   profiles / threads / replies tables with security policies. On a brand-new
+   database, also run the files in [`supabase/migrations`](supabase/migrations)
+   in filename order. The live project already has them (forum moderation
+   `20261218115727`, newsletter and contact `20261218153910`). Do not run them
+   again there.
 5. Restart `npm run dev`. Sign up, confirm your email, and the forum is live.
 
-The anon key is a **public** key — it's safe in the browser. All access is controlled by the
-Row Level Security policies in `schema.sql` (anyone can read; only signed-in users can post;
+The anon key is a **public** key — it's safe in the browser. Forum access is controlled by
+the Row Level Security policies in `schema.sql` (anyone can read; only signed-in users can post;
 you can only edit or delete your own posts).
 
-## Still to do (backend)
+## Contact and newsletter
 
-- **Contact / newsletter forms**: wire to email (e.g. Formspree) or Supabase.
+The footer "Stay Elevated" form inserts into `public.newsletter_subscribers`.
+The contact page inserts into `public.contact_messages`. Both tables allow
+`anon` and `authenticated` to insert only — there is no public `SELECT` policy,
+so the client does not chain `.select()` after `.insert()`. A duplicate
+newsletter email (`23505`) is shown as "You're already subscribed!". The schema
+already applied on the live project (version `20261218153910`) is documented in
+[`supabase/migrations/20261218154000_add_newsletter_and_contact.sql`](supabase/migrations/20261218154000_add_newsletter_and_contact.sql).
 
 ## Amazon affiliate links — automatic weekly check
 
