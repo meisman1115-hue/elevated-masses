@@ -34,14 +34,14 @@ function Block({ block }) {
     case 'h3':
       return <h3 className="mt-7 text-lg font-600 text-green">{block.text}</h3>
     case 'p':
-      return <p className="mt-4 leading-relaxed text-muted">{block.text}</p>
+      return <p className="mt-4 break-words leading-relaxed text-muted">{block.text}</p>
     case 'ul':
       return (
         <ul className="mt-4 space-y-2">
           {block.items.map((it, i) => (
             <li key={i} className="flex gap-3 text-muted">
               <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-green" aria-hidden="true" />
-              <span className="leading-relaxed">{it}</span>
+              <span className="min-w-0 break-words leading-relaxed">{it}</span>
             </li>
           ))}
         </ul>
@@ -52,7 +52,7 @@ function Block({ block }) {
           {block.items.map((it, i) => (
             <li key={i} className="flex gap-3 text-muted">
               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green/10 text-xs font-700 text-green" aria-hidden="true">{i + 1}</span>
-              <span className="pt-0.5 leading-relaxed">{it}</span>
+              <span className="min-w-0 break-words pt-0.5 leading-relaxed">{it}</span>
             </li>
           ))}
         </ol>
