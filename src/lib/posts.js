@@ -4,6 +4,97 @@
 
 export const posts = [
   {
+    slug: 'protect-terpenes-after-harvest-drying-storage-science',
+    title: 'How to Protect Your Terpenes After Harvest: What New Peer-Reviewed Drying and Storage Research Actually Shows',
+    tag: 'Post-Harvest',
+    cover: '/blog/protect-terpenes-after-harvest-drying-storage-science.jpg',
+    excerpt: 'You spent months dialing in your grow—don\'t let the last two weeks steal all your flavor. Brand-new peer-reviewed cannabis drying and storage studies show why VPD-controlled drying beats heat and freeze dryers for aroma, why glass beats plastic, and why your freezer is rough on terpenes.',
+    readTime: '8 min',
+    date: 'Dec 21, 2026',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'You spend three or four months babying a plant—checking pH, dialing in your lights, fighting off fungus gnats—and then harvest day hits. You chop, hang, jar, and hope for the best.' },
+      { type: 'p', text: 'Here is the truth that stings a little: you can grow an A+ plant and turn it into hay in 72 hours after harvest. I want everyone to win, and post-harvest is where a huge chunk of home growers accidentally leave flavor and quality on the table.' },
+      { type: 'p', text: 'For a long time, drying and storage advice was mostly grower folklore. Lately, though, peer-reviewed cannabis scientists have started putting real lab instruments—like gas chromatography and HPLC—on dried and stored flower. And some of the results might surprise you.' },
+
+      { type: 'h2', text: 'First, What Are You Actually Trying to Protect?' },
+      { type: 'p', text: 'When your buds come off the plant, you\'re mainly protecting two families of compounds living inside those frosty trichomes (the tiny, sticky resin glands coating your flowers):' },
+      { type: 'ul', items: [
+        'Cannabinoids, which start out in raw flower mostly as acidic forms like THCA and CBDA (they turn into THC and CBD when heated, a process called decarboxylation).',
+        'Terpenes (and related terpenoids), the aromatic oils that give your flower its citrus, pine, gas, or berry smell.',
+      ] },
+      { type: 'p', text: 'Terpenes split into two main weight classes that matter a ton for drying:' },
+      { type: 'ul', items: [
+        'Monoterpenes (like myrcene, limonene, and pinene) are light, super volatile molecules. They evaporate easily—which is why your house smells loud on harvest day, and why they\'re the first thing you lose if you dry wrong.',
+        'Sesquiterpenes (like beta-caryophyllene) are heavier and stick around longer.',
+      ] },
+
+      { type: 'h2', text: 'The Big Finding: Drying Method Hits Terpenes Way Harder Than THC' },
+      { type: 'p', text: 'A brand-new October 2026 peer-reviewed study in the Journal of Cannabis Research (Mallis et al., 2026) tested three drying methods on pharmaceutical-grade Cannabis sativa (\'Huckleberry\') flowers:' },
+      { type: 'ol', items: [
+        'Freeze drying (hit 12% moisture in about 11 hours)',
+        'Low-temperature oven drying at 40°C / 104°F (about 35 hours)',
+        'VPD-controlled drying (6 to 7 days)',
+      ] },
+      { type: 'p', text: 'Quick jargon check: VPD stands for Vapor Pressure Deficit. Think of it as how "thirsty" the air is—the combined pull of temperature and relative humidity that controls how fast water leaves your buds.' },
+      { type: 'p', text: 'Here is what the lab found:' },
+      { type: 'ul', items: [
+        'Cannabinoids barely budged across methods. THCA stayed the dominant cannabinoid with only minor decarboxylation across all three drying treatments. In other words, how you dry matters far more for your terpenes than for your THC percentage.',
+        'Heat (40°C / 104°F) beat up the buds the worst. Oven drying caused the greatest pigment breakdown and structural changes. No surprise there—rushing a dry with heat is a fast track to harsh, brown flower.',
+        'Freeze drying looked gorgeous—but lost the loud monoterpenes. Freeze-dried buds stayed bright green with intact trichome shapes and held onto heavier sesquiterpenes well, but lost substantial amounts of volatile monoterpenes. An earlier 2024 peer-reviewed study on three Cannabis sativa varieties (Spadafora et al., 2024, Analytical and Bioanalytical Chemistry—conducted on Italian hemp/cannabis cultivars) found the exact same trade-off: freeze drying protected acid cannabinoids well, yet stripped away volatile aroma compounds compared to gentler tray drying.',
+        'VPD-controlled drying won the flavor crown. Taking 6 to 7 days under controlled VPD preserved the highest essential oil yield and stayed closest to the plant\'s original aroma profile.',
+      ] },
+      { type: 'p', text: 'So if you\'ve been wondering whether you need a $3,000 freeze dryer in your spare bedroom just to get top-shelf flower—relax. Slow, steady, VPD-controlled drying in a cool, dark space is still backed by the latest science.' },
+      { type: 'p', text: '(One quick safety note while we\'re talking slow drying: you don\'t want it too wet or stagnant, either. A three-year study of over 2,000 fresh and dried high-THC cannabis samples by Punja et al. in Frontiers in Microbiology (2023) showed that pre- and post-harvest handling and drying conditions directly drive Total Yeast and Mold (TYM) levels. Gentle airflow around the room—never blasting directly on the buds—plus controlled humidity keeps mold from crashing the party.)' },
+
+      { type: 'h2', text: 'Storage Wars: Glass vs. Plastic, Whole vs. Ground, and the Freezer Myth' },
+      { type: 'p', text: 'Once your buds are properly dried and cured, how you store them decides whether they still smell great three months later—or taste like an old cardboard box. Here is what peer-reviewed storage studies tell us:' },
+
+      { type: 'h3', text: '1. Glass Beats Plastic (Even Thick HDPE)' },
+      { type: 'p', text: 'In Spadafora et al. (2024), researchers compared storing dried flower in open air, HDPE plastic containers (high-density polyethylene—the same rigid plastic used in many dispensaries and food tubs), and glass bottles.' },
+      { type: 'p', text: 'The surprise? HDPE plastic behaved very similarly to open-air storage, allowing more oxidation of volatile compounds than glass. If you want to slow down oxidation, airtight glass jars are the move.' },
+
+      { type: 'h3', text: '2. Keep Your Buds Whole—Don\'t Pre-Grind' },
+      { type: 'p', text: 'A landmark one-year storage study out of the Technion-Israel Institute of Technology (Milay et al., 2020, Frontiers in Plant Science) compared whole vs. ground THC- and CBD-rich buds stored in the dark across temperatures from 25°C (77°F) down to −80°C.' },
+      { type: 'p', text: 'Grinding your flower before storage was one of the worst things you could do for terpenes. Why? Breaking buds apart ruptures trichome heads and exposes way more surface area to air. Grind only what you\'re about to use.' },
+
+      { type: 'h3', text: '3. Skip the Freezer for Flower' },
+      { type: 'p', text: 'Wait—doesn\'t freezing preserve everything? Not cannabis terpenes.' },
+      { type: 'p', text: 'In that same Milay et al. (2020) study, freezing below −20°C and grinding were the least favorable conditions for preserving terpenoids, while room temperature (25°C / 77°F) caused the biggest drop in natural cannabinoids over a year. Their overall sweet spot for whole inflorescences? Darkness and cool refrigeration around 4°C (39°F).' },
+      { type: 'p', text: '(Practical home-grower tip: if you do store airtight glass jars in a fridge, never open a cold jar right away! Let it warm up to room temperature while still sealed so warm room air doesn\'t condense as moisture on your cold buds.)' },
+
+      { type: 'h3', text: '4. Light Is a Silent Potency Killer' },
+      { type: 'p', text: 'Think a clear jar sitting on a sunny windowsill looks aesthetic? Your THC disagrees.' },
+      { type: 'p', text: 'A four-year storage study (Zamengo et al., 2019, Forensic Science International) tracked high-potency cannabis stored in light at room temp (22°C / 72°F), darkness at room temp, darkness at 4°C, and darkness at −20°C. At room temperature, THC degraded steadily into CBN (cannabinol, an oxidation breakdown product)—losing nearly all of its original THC over four years. Even more interesting: temperature changed the speed of THC-to-CBN breakdown, while light changed both the speed and the chemical pathway itself.' },
+      { type: 'p', text: 'Keep your jars in a dark cabinet, drawer, or amber/UV-blocking glass.' },
+
+      { type: 'h2', text: 'Let\'s Be Honest About What Science Doesn\'t Promise' },
+      { type: 'p', text: 'Here is the honest truth: no storage method freezes your terpene profile at 100% forever. Both Milay et al. (2020) and Spadafora et al. (2024) observed that volatile terpenes decline and shift over time under every tested storage condition. Good post-harvest habits don\'t stop the clock—they slow it way down.' },
+      { type: 'p', text: 'Also, while peer-reviewed research is clear on drying temperature, VPD, light, glass vs. plastic, and keeping buds whole, controlled peer-reviewed studies on specific home-grower "burping schedules" during jar curing are still limited. Use a small hygrometer in your jar as your guide rather than guessing by feel alone.' },
+
+      { type: 'h2', text: 'Your Simple, Science-Backed Post-Harvest Checklist' },
+      { type: 'ol', items: [
+        'Dry slow with controlled VPD (around 6–7+ days) instead of rushing with heat—your monoterpenes will thank you.',
+        'Keep airflow gentle and indirect so moisture moves out without letting yeast and mold settle in.',
+        'Store in airtight glass, never plastic bags or thin HDPE tubs, to reduce oxidation.',
+        'Keep buds whole until you\'re ready to use them.',
+        'Keep jars cool and dark—out of light and away from warm rooms, and skip the deep freezer for flower.',
+      ] },
+      { type: 'p', text: 'At the end of the day, whether you\'re drying in a dedicated tent, a spare closet, or a controlled cabinet, the best way to grow is the one you choose for yourself. Just give those terpenes a fighting chance after chop day—and there\'s that.' },
+      { type: 'callout', text: 'Always check and follow your local laws and regulations regarding cannabis cultivation and possession. Nothing here is legal advice.' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources' },
+      { type: 'ol', items: [
+        'Mallis, E., Koukovinos, N., Karnoutsos, P., et al. (2026). Post-harvest drying determines cannabinoid and volatile composition in pharmaceutical cannabis (Cannabis sativa). Journal of Cannabis Research: https://link.springer.com/article/10.1186/s42238-026-00514-9',
+        'Spadafora, N. D., Felletti, S., Chenet, T., et al. (2024). The influence of drying and storage conditions on the volatilome and cannabinoid content of Cannabis sativa L. inflorescences. Analytical and Bioanalytical Chemistry, 416(16), 3797–3809: https://pmc.ncbi.nlm.nih.gov/articles/PMC11180634/',
+        'Milay, L., Berman, P., Shapira, A., Guberman, O., & Meiri, D. (2020). Metabolic Profiling of Cannabis Secondary Metabolites for Evaluation of Optimal Postharvest Storage Conditions. Frontiers in Plant Science, 11, 583605: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2020.583605/full',
+        'Zamengo, L., Bettin, C., Badocco, D., Di Marco, V., Miolo, G., & Frison, G. (2019). The role of time and storage conditions on the composition of hashish and marijuana samples: A four-year study. Forensic Science International, 298, 131–137: https://pubmed.ncbi.nlm.nih.gov/30901710/',
+        'Punja, Z. K., Ni, L., & Roberts, A. (2023). Total yeast and mold levels in high THC-containing cannabis (Cannabis sativa L.) inflorescences are influenced by genotype, environment, and pre- and post-harvest handling practices. Frontiers in Microbiology, 14, 1192035: https://pmc.ncbi.nlm.nih.gov/articles/PMC10294073/',
+      ] },
+    ],
+  },
+  {
     slug: 'bloom-boosters-phosphorus-research',
     title: 'Are You Wasting Money on Bloom Boosters? What Dr. Bruce Bugbee\'s Latest Phosphorus Research Actually Shows',
     tag: 'Nutrients',
