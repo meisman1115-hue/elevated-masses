@@ -7,7 +7,7 @@ export const posts = [
     slug: 'bloom-boosters-phosphorus-research',
     title: 'Are You Wasting Money on Bloom Boosters? What Dr. Bruce Bugbee\'s Latest Phosphorus Research Actually Shows',
     tag: 'Nutrients',
-    cover: '/blog/nutrient-reservoir-mixing.jpg',
+    cover: '/blog/bloom-boosters-phosphorus-research.jpg',
     excerpt: 'Peer-reviewed Utah State research found that raising phosphorus from 15 to 90 mg/L did not increase cannabis yield or cannabinoids. Here is what that means for PK boosters and bloom formulas.',
     readTime: '9 min',
     date: 'Dec 20, 2026',
