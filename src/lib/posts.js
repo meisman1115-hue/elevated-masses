@@ -4,6 +4,129 @@
 
 export const posts = [
   {
+    slug: 'lemon-herb-infused-finishing-oil-science-recipe',
+    title: 'Small-Batch Lemon-Herb Infused Finishing Oil (And the Peer-Reviewed Science of Decarb, Fat Choice & Dosing)',
+    tag: 'Recipes',
+    cover: '/blog/lemon-herb-infused-finishing-oil-science-recipe.jpg',
+    excerpt: 'A small-batch lemon-herb finishing oil you can dose by the teaspoon, plus the peer-reviewed science of decarboxylation, olive oil vs. MCT, and why edibles hit harder with a high-fat meal.',
+    readTime: '8 min',
+    date: 'Dec 23, 2026',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'If you want to start making edibles at home, skip the giant 9×13 pan of brownies where one corner sends you to Mars and the middle feels like a mild nap. I want everyone to win in the kitchen, and the easiest way to win is a small-batch finishing oil you can measure one teaspoon at a time.' },
+      { type: 'p', text: 'You drizzle it over warm sourdough, pasta, roasted veggies, or whipped ricotta after cooking. That protects your flavor and aroma, makes every plate customizable, and cuts out the guesswork.' },
+      { type: 'p', text: 'Even better? Almost every myth around homemade edibles—whether you need to decarb, how long to simmer, olive oil vs. MCT oil, and why eating with dinner feels so different—has real peer-reviewed lab science behind it. Let\'s cook with the data, not folklore.' },
+      { type: 'callout', text: 'Quick note before we preheat the oven: this article is educational, not legal advice. Laws around cannabis, edibles, and home possession vary wildly, so always check your local regulations before you start.' },
+
+      { type: 'h2', text: '1. Why You Have to Preheat First (Decarboxylation)' },
+      { type: 'p', text: 'Raw cured flower does not actually hold much active THC or CBD. Inside the trichomes (those frosty little resin glands), cannabinoids live mostly in their acidic forms: THCA and CBDA.' },
+      { type: 'p', text: 'Heat knocks a tiny carbon-dioxide molecule off those acids—a chemical step called decarboxylation ("decarb" for short)—and turns THCA into THC and CBDA into CBD.' },
+      { type: 'p', text: 'How much difference does that step really make? In a 2019 Frontiers in Pharmacology study (Baratta et al., 2019), researchers infused cannabis into olive oil two ways:' },
+      { type: 'ul', items: [
+        'No preheating, 120 minutes in a boiling water bath: just 0.49 mg/ml THC and 0.33 mg/ml CBD (with most of the THCA and CBDA stuck unconverted).',
+        'Preheated at 115°C (240°F) for 40 minutes, then infused: 3.79 mg/ml THC—nearly 8× more active THC—and 4.26 mg/ml CBD, with THCA almost gone (0.03 mg/ml) and no detectable CBN (the sluggish oxidation byproduct of degraded THC).',
+      ] },
+      { type: 'p', text: 'They also tested a hotter preheat at 140°C (284°F) for 30 minutes. That pushed THC slightly higher (3.92 mg/ml) and converted much more CBDA (5.44 mg/ml CBD), but trace CBN appeared (0.11 mg/ml) because you\'re creeping closer to THC\'s breakdown and evaporation zone.' },
+      { type: 'p', text: 'And if you grow or cook with CBD-rich flower, there\'s an extra catch. Wang et al. (2016) showed in Cannabis and Cannabinoid Research that THCA-A decarboxylates roughly twice as fast as CBDA (and CBGA), and CBDA also suffers greater unexplained loss during heating (about 18% at 110°C and 25% at 130°C in extracts, versus ~8% for THCA-A at 110°C). A 2026 ACS Omega study on CBD-rich hemp flower (Carrera et al., 2026—note this was hemp, specifically testing high-temp dry heat up to 230°C) likewise found that overheating rapidly destroys total CBD and degrades newly formed THC into CBN rather than turning CBD into THC.' },
+      { type: 'p', text: 'Kitchen translation: Low and controlled beats blazing hot. Home ovens routinely swing ±15–25°F from what the dial claims, so a cheap stainless oven thermometer is the best $8 upgrade you can buy. Also, lab studies like Wang et al. (2016) used vacuum ovens on extracts, not your kitchen range—so treat home temps as a solid target, not magic precision.' },
+
+      { type: 'h2', text: '2. Oil Beats Water, and MCT Holds Terpenes Longer' },
+      { type: 'p', text: 'Ever tried simmering flower in plain water for "cannabis tea" and wondered why it barely did anything? Cannabinoids are lipophilic—meaning they love fat and hate water. Think peanut butter, not Kool-Aid. Baratta et al. (2019) directly confirmed that water-based decoctions recovered so little THC and CBD that they recommended oil-based preparations instead.' },
+      { type: 'p', text: 'Bonus myth-buster from the same paper: once flower was preheated at 140°C for 30 minutes, changing the boiling-water-bath time between 30, 60, and 120 minutes did not meaningfully boost cannabinoid levels (3.35, 3.92, and 3.22 mg/ml THC). In other words, you don\'t need to babysit a slow cooker for eight hours to get a solid infusion.' },
+      { type: 'p', text: 'So which oil should you grab? Extra-virgin olive oil or MCT (medium-chain triglyceride) oil? A 2020 Molecules study (Ramella et al., 2020) compared medical cannabis infused into olive oil versus MCT oil over 90 days of refrigerated storage:' },
+      { type: 'ul', items: [
+        'Cannabinoids: No meaningful difference between the two oils—both kept cannabinoids stable for the first 60 days.',
+        'Terpenes (aroma & flavor compounds): MCT oil pulled out significantly more terpenes and held them steady across all 90 days, while olive oil lost a noticeable chunk of terpenes after 15–30 days.',
+      ] },
+      { type: 'p', text: 'My practical pick:' },
+      { type: 'ul', items: [
+        'Making a small batch you\'ll enjoy within 2–3 weeks on bread, pasta, or veggies? Extra-virgin olive oil tastes amazing right out of the jar.',
+        'Making a larger batch to store for 1–3 months (or wanting maximum terpene retention and neutral flavor)? MCT oil wins on paper.',
+      ] },
+      { type: 'p', text: 'The best way to grow—and cook—is the one you choose for yourself.' },
+
+      { type: 'h2', text: '3. Dosing Math (Without Pretending It\'s a Lab Report)' },
+      { type: 'p', text: 'Here is the honest math for estimating strength before you drizzle:' },
+      { type: 'ol', items: [
+        'Start with the flower weight in milligrams: 1 gram = 1,000 mg.',
+        'Multiply by THCA% (or CBDA%): If your flower is lab-tested at 20% THCA, 1,000 × 0.20 = 200 mg THCA.',
+        'Multiply by 0.877: When THCA loses CO₂ during decarb, it gets lighter (314.47 / 358.47 ≈ 0.877). So 200 × 0.877 ≈ 175 mg maximum theoretical THC.',
+        'Account for kitchen reality: Home decarb and straining are never 100% efficient—you always lose a little oil clinging to plant material and some conversion/transfer efficiency. Assuming roughly 65–80% real-world recovery puts 1 gram of 20% THCA flower in ½ cup (24 teaspoons) of oil at around 4.8–5.8 mg THC per teaspoon (or ~7.3 mg/tsp theoretical ceiling).',
+        'Don\'t have lab-tested potency? Be even more conservative—treat homegrown strength as an estimate, label the jar with your best guess, and test a ½ teaspoon first before serving anyone else.',
+      ] },
+
+      { type: 'h2', text: '4. The Recipe: Small-Batch Lemon-Herb Infused Finishing Oil' },
+      { type: 'p', text: 'Makes ½ cup (24 teaspoons) — gentle, flexible, and easy to dose.' },
+
+      { type: 'h3', text: 'Ingredients (Base Infused Oil)' },
+      { type: 'ul', items: [
+        '1 g cured cannabis flower, coarsely hand-broken into pea-sized pieces (for a gentler ~2.5 mg/tsp batch, use 0.5 g, or bump to 2 g only if you want ~10–12 mg/tsp and know your tolerance—check the math above!)',
+        '½ cup (118 mL) extra-virgin olive oil (best flavor for short-term use) or MCT oil (neutral taste, longer terpene retention)',
+      ] },
+
+      { type: 'h3', text: 'Fresh Finishing Add-Ins (Added right when serving, never stored long-term in the oil!)' },
+      { type: 'ul', items: [
+        'Zest of ½ fresh lemon + a squeeze of lemon juice',
+        '2 cloves roasted garlic, lightly mashed (warmed/roasted until soft and golden)',
+        '1 small sprig finely chopped fresh rosemary (or a pinch of dried thyme/rosemary)',
+        'Flaky sea salt & cracked black pepper',
+        'Warm crusty sourdough, cooked pasta, or roasted vegetables for serving',
+      ] },
+
+      { type: 'h3', text: 'Equipment' },
+      { type: 'ul', items: [
+        'Oven thermometer (trust this over your oven dial)',
+        'Parchment-lined baking sheet or oven-safe mason jar with loose lid',
+        'Small saucepan + heatproof glass jar (double-boiler / water-bath setup)',
+        'Fine-mesh strainer + unbleached cheesecloth (or coffee filter)',
+        'Amber glass dropper bottle or small lidded dark glass jar + permanent marker/tape label',
+      ] },
+
+      { type: 'h3', text: 'Step-by-Step Instructions' },
+      { type: 'ol', items: [
+        'Verify oven temperature. Place your oven thermometer in the center rack and preheat to 240°F (115°C). Wait until the thermometer actually settles there.',
+        'Coarsely break up your flower. Don\'t turn it into dust—pea-sized pieces decarb evenly and are much easier to strain cleanly without green plant-matter taste.',
+        'Decarboxylate. Spread the flower on parchment (or seal loosely in a small oven-safe glass jar to cut kitchen odor) and bake for 40 minutes at 240°F (115°C). For CBD-rich flower, remember CBDA converts slower—many folks push slightly longer or warmer (around 250°F / 120°C for 45–60 min), though hotter temps trade away a bit of terpene aroma and risk minor CBN formation.',
+        'Infuse gently in a water bath. Transfer the cooled decarbed flower and ½ cup oil into a clean glass jar. Set it in a saucepan of gently simmering water (water around the lower half of the jar, not boiling over) for 60 minutes, swirling occasionally. Keeping it in a water bath caps the heat near 212°F (100°C) so you don\'t scorch the oil or fry your terpenes—and remember Baratta et al. (2019) showed marathon multi-hour simmers didn\'t meaningfully increase extraction.',
+        'Strain gently—don\'t wring like a wet towel. Pour the warm oil through a cheesecloth-lined strainer into a clean jar. Let gravity do the work. Lightly press if you like, but squeezing hard forces extra chlorophyll and bitter plant waxes into your oil.',
+        'Store safely and label clearly. Pour the plain infused oil into a dark glass bottle or jar, label it with the date, cultivar, and estimated mg/teaspoon, and refrigerate. Keep it well out of reach of kids and pets.',
+        'Finish right before eating (critical food-safety step!). Never store fresh raw garlic or wet fresh herbs submerged in oil—that creates an oxygen-free environment where Clostridium botulinum spores can grow. Instead, measure your desired teaspoon(s) of chilled/room-temp infused oil into a small dipping bowl, then stir in mashed roasted garlic, fresh lemon zest, chopped rosemary, flaky salt, and black pepper right when it\'s time to eat. Dip warm sourdough or toss with warm pasta off the heat, and there\'s that.',
+      ] },
+      { type: 'callout', text: 'Critical food-safety step: never store fresh raw garlic or wet fresh herbs submerged in oil. That creates an oxygen-free environment where Clostridium botulinum spores can grow. Stir mashed roasted garlic, fresh lemon zest, chopped rosemary, flaky salt, and black pepper into the infused oil right when it\'s time to eat.' },
+      { type: 'p', text: '(Note: Olive oil solidifies slightly in the fridge—just let your jar sit on the counter for 10 minutes or run the closed jar briefly under warm tap water before measuring.)' },
+
+      { type: 'h2', text: '5. Why Edibles Sneak Up (Especially With Dinner)' },
+      { type: 'p', text: 'Ever eaten an edible, felt nothing at 45 minutes, grabbed a second helping, and deeply regretted your life choices an hour later? Peer-reviewed human studies explain exactly why:' },
+      { type: 'ul', items: [
+        'Delayed peak: In a Johns Hopkins controlled brownie study (Spindle et al., 2020), blood levels of THC and 11-OH-THC (a potent active metabolite your liver creates when you digest THC) peaked 1.5 to 2 hours after eating and usually drifted back toward baseline within about 8 hours. Women also showed higher peak blood levels than men, partly tied to lower average body weight/BMI.',
+        'Food dramatically amplifies the ride: In a randomized crossover study comparing fasted dosing vs. eating a high-fat meal (Lunn et al., 2019), high-fat food delayed peak time for 11-OH-THC by ~3.5× and boosted total 24-hour exposure by ~2.7× at 5 mg THC and ~2× at 10 mg THC.',
+      ] },
+      { type: 'p', text: 'Put simply: a meal with olive oil, cheese, or pasta slows down absorption and lets your body absorb way more THC over time.' },
+      { type: 'p', text: 'The golden kitchen rule: Start low (2.5–5 mg or less if you\'re new to edibles), eat it calmly, and wait at least 2 full hours before deciding you want more.' },
+
+      { type: 'h2', text: 'Quick Summary' },
+      { type: 'ul', items: [
+        'Always decarb first: Skipping the oven leaves almost all THCA/CBDA unconverted (~8× less active THC in Baratta et al., 2019).',
+        'Use oil, not water: Cannabinoids are fat-loving; ~60 minutes in a gentle water bath gets the job done without 8-hour crockpot marathons.',
+        'Choose your oil by timeline: Olive oil for fresh 2–3 week culinary flavor; MCT oil if you want terpene stability over 1–3 months in the fridge.',
+        'Keep add-ins separate: Stir garlic, lemon zest, and herbs in right at serving for food safety.',
+        'Dose by the teaspoon and wait 2 hours: High-fat food slows onset and roughly doubles to nearly triples total exposure.',
+      ] },
+      { type: 'p', text: 'If you try this finishing oil—whether on crusty sourdough, roasted Brussels sprouts, or lemon pasta—drop a note in the Elevated Masses forum and tell me how it turned out! Learn, grow, and share.' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources' },
+      { type: 'ol', items: [
+        'Wang et al. (2016), Cannabis and Cannabinoid Research — https://pmc.ncbi.nlm.nih.gov/articles/PMC5549281/',
+        'Baratta et al. (2019), Frontiers in Pharmacology — https://pmc.ncbi.nlm.nih.gov/articles/PMC6603222/',
+        'Ramella et al. (2020), Molecules — https://pmc.ncbi.nlm.nih.gov/articles/PMC7412533/',
+        'Lunn et al. (2019), Cannabis and Cannabinoid Research — https://pmc.ncbi.nlm.nih.gov/articles/PMC6922062/',
+        'Spindle et al. (2020), Journal of Analytical Toxicology — https://pmc.ncbi.nlm.nih.gov/articles/PMC7549129/',
+        'Carrera et al. (2026), ACS Omega — https://pmc.ncbi.nlm.nih.gov/articles/PMC13688481/',
+      ] },
+    ],
+  },
+  {
     slug: 'protect-terpenes-after-harvest-drying-storage-science',
     title: 'How to Protect Your Terpenes After Harvest: What New Peer-Reviewed Drying and Storage Research Actually Shows',
     tag: 'Post-Harvest',
