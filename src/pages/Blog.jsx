@@ -3,7 +3,7 @@ import { PageHeader } from '../components/ui.jsx'
 import { ArrowRight, Clock, Calendar } from 'lucide-react'
 import { posts } from '../lib/posts.js'
 
-const categories = ['All', 'Beginner', 'Builds', 'Troubleshooting', 'Gear', 'Nutrients', 'Harvest']
+const categories = ['All', 'Beginner', 'Builds', 'Troubleshooting', 'Gear', 'Nutrients', 'Harvest', 'Post-Harvest', 'Growing Media', 'Recipes']
 
 export default function Blog() {
   const [featured, ...rest] = posts
