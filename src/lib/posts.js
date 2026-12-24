@@ -10,7 +10,7 @@ export const posts = [
     cover: '/blog/lemon-herb-infused-finishing-oil-science-recipe.jpg',
     excerpt: 'A small-batch lemon-herb finishing oil you can dose by the teaspoon, plus the peer-reviewed science of decarboxylation, olive oil vs. MCT, and why edibles hit harder with a high-fat meal.',
     readTime: '8 min',
-    date: 'Dec 23, 2026',
+    date: 'Dec 24, 2026',
     author: 'MrGrowUrOwn',
     body: [
       { type: 'p', text: 'If you want to start making edibles at home, skip the giant 9×13 pan of brownies where one corner sends you to Mars and the middle feels like a mild nap. I want everyone to win in the kitchen, and the easiest way to win is a small-batch finishing oil you can measure one teaspoon at a time.' },
