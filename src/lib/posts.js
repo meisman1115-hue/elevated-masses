@@ -4,6 +4,80 @@
 
 export const posts = [
   {
+    slug: 'wet-trim-vs-dry-trim-potency-terpenes-mold-science',
+    title: 'Wet Trim vs. Dry Trim: What Peer-Reviewed Science Actually Says About Potency, Terpenes, and Mold',
+    tag: 'Post-Harvest',
+    cover: '/blog/wet-trim-vs-dry-trim-potency-terpenes-mold-science.jpg',
+    excerpt: 'Should you trim buds fresh off the plant or wait until they dry? Three peer-reviewed studies on high-THC cannabis break down the real trade-off between potency, aroma, trichome damage, and mold.',
+    readTime: '7 min',
+    date: 'Dec 26, 2026',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'Ask ten growers whether to trim wet or trim dry, and you\'ll get twelve strong opinions and at least one heated speech about "ruining the whole harvest." I want everyone to win at trim jail—because sitting there for hours with sticky scissors is already enough character building on its own.' },
+      { type: 'p', text: 'So instead of repeating grower folklore, let\'s check what actual peer-reviewed studies on high-THC cannabis found. Spoiler: it\'s not a simple "one way wins everything" answer. Wet trimming and dry trimming each win a different battle—and there\'s that.' },
+      { type: 'callout', text: 'Quick note: This article is for education, not legal advice. Laws around growing, harvesting, and possessing cannabis vary by location, so always check your local regulations.' },
+
+      { type: 'h2', text: 'First, Quick Definitions (No Jargon Left Behind)' },
+      { type: 'p', text: 'Before we dive into the lab results, let\'s put a few terms in plain English:' },
+      { type: 'ul', items: [
+        'Sugar leaves: The tiny leaves tucked right into the flower buds, dusted with frosty resin.',
+        'Trichomes: Those microscopic, mushroom-shaped resin glands on flowers and sugar leaves where cannabinoids (like THCA and THC) and terpenes (the aromatic oils that give cannabis its smell) are made and stored.',
+        'Wet trim vs. dry trim: Wet trimming removes leaves right at harvest while the plant is fresh and full of water. Dry trimming hangs the stems to dry first, then trims the leaves off afterward.',
+        'Total yeast and mold (TYM): A lab safety test measuring live fungal microbes on flower, reported in colony-forming units per gram (cfu/g).',
+        'Water activity (aw): Not the same as moisture percentage—it measures how much "free" water is actually available for mold and yeast to use on a 0 to 1 scale.',
+      ] },
+
+      { type: 'h2', text: '1. The Surprise Trade-Off: Mild Wet Trim vs. Dry Trim' },
+      { type: 'p', text: 'In a 2024 peer-reviewed study published in Medical Cannabis and Cannabinoids, researchers (Brikenstein et al., 2024) ran a clean head-to-head test on the high-THC hybrid cultivar Gen12 (30 flowers per group, 5 chemical replicates analyzed per group).' },
+      { type: 'p', text: 'They compared three approaches, all trimmed to the exact same finished look before testing:' },
+      { type: 'ul', items: [
+        'Mild wet trim (MWT): Stems removed and sugar leaves snipped halfway before drying (final clean-up trim after drying).',
+        'Aggressive wet trim (AWT): Stems and all sugar leaves stripped completely on harvest day.',
+        'Dry trim (DT): Whole flowers dried for 6 days first, then trimmed cleanly afterward.',
+      ] },
+      { type: 'p', text: 'The results were a genuine plot twist:' },
+      { type: 'ul', items: [
+        'Potency winner: Mild wet trim. MWT finished with 4% higher total cannabinoids than dry trimming and 3.5% higher than aggressive wet trimming. Even more interesting, MWT was the only group that significantly raised THCA, CBDA, CBGA, THC, and CBG above harvest-day baseline. Why? The researchers think trimming halfway creates a mild stress signal while leaving enough leaf tissue attached to keep supplying sugars and metabolic building blocks (precursors like acetyl-CoA) into early drying. Strip all the sugar leaves wet (AWT), and you lose that sugar pipeline—which wiped out the bonus.',
+        'Aroma winner: Dry trim. Flip over to terpenes, and the scoreboard reversed. For over 80% of the mono- and sesquiterpenes tested—including β-caryophyllene, α-pinene, β-pinene, α-humulene, and γ-elemene—only dry trimming significantly increased concentrations compared to both harvest day and the wet-trim groups. (Two exceptions stood out: β-myrcene peaked in MWT, and β-eudesmol rose equally across all three methods.)',
+      ] },
+      { type: 'p', text: 'The honest lab caveat: This study only tested one cultivar (Gen12) and dried flowers inside specialized controlled-atmosphere chambers at 15°C (59°F) and under 10% relative humidity with silica gel down to 10% ± 1% moisture in 6 days. That is way drier than a typical home drying space. Treat the 4% bump as a fascinating biological clue and trade-off, not a guaranteed number in your own tent.' },
+
+      { type: 'h2', text: '2. What About Mold? Why Hang-Drying Wins on Microbes' },
+      { type: 'p', text: 'If you grow in a humid climate—or just really don\'t want to gamble with fuzzy surprises—there\'s a second piece of evidence worth knowing.' },
+      { type: 'p', text: 'In a 2023 Frontiers in Microbiology study (Punja et al., 2023), researchers examined more than 2,000 fresh and dried high-THC cannabis samples collected between 2019 and 2022 to track total yeast and mold (TYM). When they compared commercial wet trim + rack drying against hang-drying whole stems + dry trim, hang-drying had significantly lower yeast and mold counts (p < 0.05) across tested samples.' },
+      { type: 'p', text: 'Most of the microbes recovered were Penicillium, Aspergillus, and Cladosporium. Why did wet trimming invite more of them? Cutting fresh, wet tissue creates open injury sites right while moisture is high—giving airborne or resident fungi an easy doorway to colonize before the flower dries down.' },
+      { type: 'p', text: 'One fair nuance: the wet-trimmed samples in that commercial study were stripped off stems and machine-trimmed, not gently hand-snipped halfway. Still, the underlying biology applies to your trim table too—fresh wet wounds take longer to seal while moisture is high.' },
+      { type: 'p', text: 'During 6-day hang-dry tracking, TYM briefly ticked up during days 1–3, then dropped sharply to roughly 2,000 cfu/g by day 6 (final moisture around 13%, range 11–14%; water activity ~0.65–0.70 aw). None of the 35 hang-dry samples hit zero—and as the paper notes (citing Carter, 2019), water activity above 0.70 aw can still support yeast and mold growth. Keeping things clean and drying down into that safe zone matters more than any single magic trick.' },
+
+      { type: 'h2', text: '3. Hand-Trimming vs. Machine-Trimming: Protect Those Heads' },
+      { type: 'p', text: 'Before you rush out to buy a spinning bowl trimmer because your wrists are filing a formal complaint, check the microscope shots.' },
+      { type: 'p', text: 'In a separate 2023 Journal of Cannabis Research study (Punja, Sutton & Kim, 2023), researchers put dried Pink Kush buds (dried 5 days at 21–24°C and 50–55% RH) under a scanning electron microscope:' },
+      { type: 'ul', items: [
+        'Hand-trimmed buds: Most glandular trichome heads stayed intact with very little physical damage.',
+        'Machine-trimmed buds: Many trichome heads were detached, broken off, or collapsed—especially along the outer edges of the bracts—leaving bare stalks behind.',
+      ] },
+      { type: 'p', text: 'Drying itself caused the stalks to twist and shrivel slightly, which is totally normal, while most intact heads and their protective outer skin stayed intact. So if you can spare the patience, gentle hand-trimming protects the exact little resin globes you spent months growing.' },
+
+      { type: 'h2', text: 'How to Pick the Right Trim Method for Your Grow' },
+      { type: 'p', text: 'Here\'s the practical takeaway—no dogma required:' },
+      { type: 'ul', items: [
+        'Choose dry trimming (hang whole stems, trim after drying) if your top priorities are terpene preservation, lower mold risk, or you live somewhere dry where whole stems slow down drying nicely.',
+        'Try a gentle, mild wet trim (leave half the sugar leaves on, keep your space clean and moving air) if you are experimenting with higher-humidity rooms where you want slightly better airflow around dense colas—just skip aggressive naked wet stripping.',
+        'Skip aggressive machine trimming for your personal stash whenever possible; hand-snipping keeps far more trichome heads intact on the bud instead of glued to a tumbling grate.',
+        'Keep moisture and cleanliness front and center: Aim for slow, even drying toward the safe-storage moisture zone (roughly 11–14% moisture / 0.65–0.70 aw or slightly below) and clean your scissors often.',
+      ] },
+      { type: 'p', text: 'The best way to grow is the one you choose for yourself. Pick the trim routine that matches your environment, your patience level, and what you value most in the jar—learn, grow, and share!' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources' },
+      { type: 'ol', items: [
+        'Brikenstein, N., Birenboim, M., Kenigsbuch, D., & Shimshoni, J. A. (2024). Optimization of Trimming Techniques for Enhancing Cannabinoid and Terpene Content in Medical Cannabis Inflorescences. Medical Cannabis and Cannabinoids, 7(1), 111–118 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11249524/',
+        'Punja, Z. K., Ni, L., Lung, S., & Buirs, L. (2023). Total yeast and mold levels in high THC-containing cannabis (Cannabis sativa L.) inflorescences are influenced by genotype, environment, and pre- and post-harvest handling practices. Frontiers in Microbiology, 14, 1192035 — https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1192035/full',
+        'Punja, Z. K., Sutton, D. B., & Kim, T. (2023). Glandular trichome development, morphology, and maturation are influenced by plant age and genotype in high THC-containing cannabis (Cannabis sativa L.) inflorescences. Journal of Cannabis Research, 5, 12 — https://pmc.ncbi.nlm.nih.gov/articles/PMC10071647/',
+      ] },
+    ],
+  },
+  {
     slug: 'lemon-herb-infused-finishing-oil-science-recipe',
     title: 'Small-Batch Lemon-Herb Infused Finishing Oil (And the Peer-Reviewed Science of Decarb, Fat Choice & Dosing)',
     tag: 'Recipes',
