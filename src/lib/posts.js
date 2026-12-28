@@ -4,6 +4,73 @@
 
 export const posts = [
   {
+    slug: 'uv-light-cannabis-thc-myth-science',
+    title: 'Does UV Light Really Boost THC? What Peer-Reviewed Research (Including Dr. Bugbee\'s Lab) Actually Found',
+    tag: 'Gear',
+    cover: '/blog/uv-light-cannabis-thc-myth-science.jpg',
+    excerpt: 'Grow shops say a UV bar in late flower stresses plants into making more THC. Peer-reviewed studies on modern high-cannabinoid cannabis found that boost did not show up, and high UV doses can damage plants and cut yield.',
+    readTime: '4 min',
+    date: 'Dec 28, 2026',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'Walk into any grow shop and someone will tell you: "Add a UV bar in late flower. It stresses the plant and makes it pump out more THC."' },
+      { type: 'p', text: 'It\'s a great story. It makes sense on paper. And there\'s one problem: when researchers actually tested it on modern, high-potency cannabis, the boost didn\'t show up.' },
+      { type: 'p', text: 'Let\'s dig in. I want everyone to win, and that includes your electric bill.' },
+
+      { type: 'h2', text: 'First, what is UV?' },
+      { type: 'p', text: 'UV (ultraviolet) light is light with shorter wavelengths than we can see. Scientists split it into three bands:' },
+      { type: 'ul', items: [
+        'UV-A (315–399 nm): the mildest band',
+        'UV-B (280–314 nm): stronger, the "sunburn" band',
+        'UV-C (under 280 nm): the earth\'s atmosphere filters it out of sunlight',
+      ] },
+      { type: 'p', text: 'UV photons can damage cells. Plants defend themselves by making protective compounds that soak up UV, kind of like sunscreen.' },
+
+      { type: 'h2', text: 'Where the myth came from' },
+      { type: 'p', text: 'Cannabinoids absorb UV. So the theory goes: more UV means the plant makes more cannabinoids to protect itself. Makes sense, right?' },
+      { type: 'p', text: 'Some early support came from studies in the 1980s (Lydon, Teramura & Coffman, 1987). But as Dr. Bruce Bugbee\'s lab points out, the 1980s evidence came from low-cannabinoid plants. Today\'s cultivars are a very different animal.' },
+
+      { type: 'h2', text: 'What modern studies found' },
+
+      { type: 'h3', text: '1. University of Guelph, 2021 (Frontiers in Plant Science)' },
+      { type: 'p', text: 'Researchers gave two THC cultivars extra UV-B every day through 9 weeks of flower, from very low to fairly high doses. The results:' },
+      { type: 'ul', items: [
+        'More UV meant more damage: smaller plants and leaves, deformed leaves, browning pistils, and lower photosynthesis.',
+        'In one cultivar, yield and THC/CBD concentration went down as UV went up.',
+        'Total terpenes went down in both cultivars.',
+        'Their conclusion: no commercially relevant benefit to yield or cannabinoids.',
+      ] },
+
+      { type: 'h3', text: '2. 2022 follow-up (Frontiers in Plant Science)' },
+      { type: 'p', text: 'A high-THC cultivar got either UV-A or UV-A + UV-B. No UV effect on yield or flower cannabinoid concentration. What did help? More regular light. Flower yield was about 1.6× higher at 1,000 vs. 600 µmol/m²/s PPFD. (PPFD = how many usable light particles hit a spot of canopy each second.)' },
+
+      { type: 'h3', text: '3. Dr. Bruce Bugbee\'s lab at Utah State, 2023 (Westmoreland, Kusuma & Bugbee)' },
+      { type: 'p', text: 'They thought maybe earlier studies used too little UV, so they cranked it up to 41–218% of the UV-to-light ratio of summer sunlight. Cannabinoids came in 3–13% higher, but that difference wasn\'t statistically significant. In plain words, it could easily be random noise. The highest UV dose also cut flower yield and stressed the plants. Their conclusion: more UV "is not an effective approach to increase cannabinoid concentration in high-cannabinoid cultivars."' },
+
+      { type: 'callout', text: 'Honest caveat: that 2023 study used a high-CBD cultivar, and I\'m extrapolating it to THC plants. The other two studies used THC cultivars and point the same way, though. Science is never 100% finished. A future study could find a specific cultivar or timing where UV helps. Right now, the evidence just isn\'t there.' },
+
+      { type: 'h2', text: 'So what should you do?' },
+      { type: 'ul', items: [
+        'Spend your money on PAR light first. PAR is the 400–700 nm light plants use for photosynthesis. More photons on the canopy = more flower, and that one\'s well documented.',
+        'Prioritize efficiency. Dr. Bugbee\'s 2021 lighting work showed fixture efficacy (how many photons you get per watt) matters more for cost-effective cannabinoid production than fine-tuning the spectrum.',
+        'Already own a UV bar? No shame. Just know it isn\'t magic, high doses can hurt yield and terpenes, and UV-B is rough on your eyes and skin. Wear UV-rated eye protection around it.',
+      ] },
+      { type: 'p', text: 'The best way to grow is the one you choose for yourself. Now you can choose with the data in hand, and there\'s that.' },
+      { type: 'p', text: 'As always, cannabis laws vary. Check your local regulations before you grow.' },
+      { type: 'p', text: 'Got a UV experience, or a question? Bring it to the Elevated Masses forum. Learn, grow, and share.' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources' },
+      { type: 'ol', items: [
+        'Rodriguez-Morrison, Llewellyn & Zheng (2021), Frontiers in Plant Science: Cannabis Inflorescence Yield and Cannabinoid Concentration Are Not Increased With Exposure to Short-Wavelength Ultraviolet-B Radiation. https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.725078/full',
+        'Frontiers in Plant Science (2022): Indoor grown cannabis yield increased proportionally with light intensity, but ultraviolet radiation did not affect yield or cannabinoid content. https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.974018/full',
+        'Westmoreland, Kusuma & Bugbee (2023), Frontiers in Plant Science: Elevated UV photon fluxes minimally affected cannabinoid concentration in a high-CBD cultivar. https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220585/full',
+        'Westmoreland, Kusuma & Bugbee (2021), PLOS ONE: Cannabis lighting: Decreasing blue photon fraction increases yield but efficacy is more important for cost effective production of cannabinoids. https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0248988',
+        'Lydon, Teramura & Coffman (1987), Photochemistry and Photobiology: UV-B radiation effects on photosynthesis, growth and cannabinoid production of two Cannabis sativa chemotypes. https://doi.org/10.1111/j.1751-1097.1987.tb04757.x',
+      ] },
+    ],
+  },
+  {
     slug: 'wet-trim-vs-dry-trim-potency-terpenes-mold-science',
     title: 'Wet Trim vs. Dry Trim: What Peer-Reviewed Science Actually Says About Potency, Terpenes, and Mold',
     tag: 'Post-Harvest',
