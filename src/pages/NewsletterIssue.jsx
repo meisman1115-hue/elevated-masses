@@ -23,7 +23,7 @@ export default function NewsletterIssue() {
           <Link to="/newsletter" className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-green">
             <ArrowLeft size={15} /> Back to newsletter
           </Link>
-          <span className="chip mt-6 w-fit">{issue.issue}</span>
+          <span className="chip mt-6 flex w-fit">{issue.issue}</span>
           <h1 className="mt-4 text-3xl font-700 leading-tight text-fg sm:text-4xl">{issue.title}</h1>
           <p className="mt-4 text-lg leading-relaxed text-muted">{issue.excerpt}</p>
           <div className="mt-6 flex flex-wrap items-center gap-5 text-xs text-muted">
