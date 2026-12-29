@@ -4,6 +4,79 @@
 
 export const posts = [
   {
+    slug: 'what-curing-actually-does-cannabis-science',
+    title: 'What Does Curing Actually Do? New Peer-Reviewed Science on "The Cure"',
+    tag: 'Post-Harvest',
+    cover: '/blog/what-curing-actually-does-cannabis-science.jpg',
+    excerpt: 'A November 2026 peer-reviewed study tracked flowers day by day through a full cure and found terpenes peaked early, then declined. Cannabinoid percentages can rise without the plant making new THC or CBD, so curing is about smoothness, aroma, and safety.',
+    readTime: '6 min',
+    date: 'Dec 29, 2026',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'You chopped, you hung, you dried. Now everybody online tells you the real magic happens in the jar.' },
+      { type: 'p', text: '"Cure it for two months and it\'ll double in potency!"' },
+      { type: 'p', text: 'Let\'s slow down. I want everyone to win, and that means knowing what curing really does and what it doesn\'t. Good news: a brand-new peer-reviewed study from November 2026 tracked flowers day by day through a full cure. Let\'s dig in.' },
+
+      { type: 'h2', text: 'First, What Is Curing?' },
+      { type: 'p', text: 'Curing is the slow "rest" after drying. You put dried buds in a sealed container (usually a glass jar) at moderate temperature and humidity, and let them sit for days to weeks.' },
+      { type: 'p', text: 'The postharvest review literature most often cites about 18°C (64°F) and 60% relative humidity for around 14 days as the go-to recipe (Das et al., 2022; Huebner et al., 2026).' },
+      { type: 'p', text: 'Quick jargon check: relative humidity (RH) is how full of water the air is compared with the most it could hold at that temperature. Water activity (aw) is a similar idea for the bud itself: how much "free" water is available for mold to use, on a scale from 0 to 1.' },
+
+      { type: 'h2', text: 'The New Study: Tracking a Cure for 42 Days' },
+      { type: 'p', text: 'Researchers at Humboldt University Berlin followed 12 hemp plants (cv. Fedora 17, a high-CBD/CBG industrial hemp variety) through a 42-day post-harvest process: harvest, 8 days of drying, then curing at 18–20°C and 58–62% RH. They sampled the same plants at six time points (Huebner et al., 2026, Plants).' },
+      { type: 'p', text: 'Here\'s what they found:' },
+      { type: 'ul', items: [
+        'Terpenes peaked early. Terpene levels hit their highest point on day 13, only about five days into the cure, at 1.7 to 4.6 times the harvest level. Then they declined.',
+        'Even the "tough" terpenes faded. β-caryophyllene (a heavier, usually more stable terpene) fell about 52% from its peak by day 42, in the same range as myrcene (−72%) and limonene (−70%).',
+        'Chlorophyll broke down. Chlorophyll a (the green pigment) dropped to less than half of its harvest value by day 30. That lines up with the "less green, less grassy" change growers notice.',
+        'Cannabinoids and terpenes didn\'t peak at the same time. Cannabinoid concentrations kept rising through day 42, but terpenes were already sliding.',
+      ] },
+
+      { type: 'h2', text: 'The Big Caveat: "Concentration" Isn\'t "More"' },
+      { type: 'p', text: 'This part matters, so I\'ll be straight with you.' },
+      { type: 'p', text: 'All the numbers were measured per gram of dry weight. If the flower loses other stuff (sugars and other plant material being broken down) while the cannabinoids stay put, the cannabinoid percentage rises even though the plant didn\'t make any new ones. The authors say outright that they can\'t tell those two apart. They also note that, to their knowledge, no study has shown a net increase in the absolute amount of cannabinoids during curing.' },
+      { type: 'p', text: 'So the "long cure doubles your potency" claim? Not supported by the science. A longer cure may shift percentages a bit, but it\'s not building new THC or CBD in the jar. And there\'s that.' },
+
+      { type: 'h2', text: 'What About Jar Type, Moisture, and Mold?' },
+      { type: 'p', text: 'A 2025 Cornell study (Baek et al., Plants) dried two hemp cultivars three ways, then cured them in sealed glass jars or mylar bags, in the dark at room temperature.' },
+      { type: 'ul', items: [
+        'Curing didn\'t significantly change total cannabinoids, but it did cause some decarboxylation (acid forms like CBDA slowly converting to their "active" forms like CBD) and reduced greenness.',
+        'Moisture crept back up during curing, by about 3–14 percentage points depending on the sample, and the jar-vs-mylar difference wasn\'t significant overall.',
+        'One note so nobody gets the wrong idea: that study liked fast hot-air drying at 75°C for mold control and speed, but it didn\'t measure terpenes. Our Dec 21 post covered research showing that heat costs you aroma. For smokable flower, I\'d still lean on slow, controlled drying.',
+      ] },
+      { type: 'p', text: 'Why does the moisture bounce-back matter? Mold. Peer-reviewed work on cannabis yeast and mold notes that water activity above about 0.70 aw can still support yeast and mold growth (Punja et al., 2023, Frontiers in Microbiology). The Huebner team also warns that stretching a cure out needs close monitoring of humidity and water activity because of mold risk, especially Aspergillus.' },
+
+      { type: 'h2', text: 'Honest Gaps in the Research' },
+      { type: 'ul', items: [
+        'Both studies used hemp (high-CBD/CBG, low-THC). I\'m extrapolating to high-THC cannabis here. The chemistry is similar, but cultivar and growing conditions matter.',
+        'Huebner et al. didn\'t sample between day 13 and day 23, so we don\'t know the exact best day, just that terpenes peaked early in the cure.',
+        'There are still almost no controlled studies on specific home "burping schedules." Anyone who gives you an exact burp-by-the-hour plan is guessing.',
+      ] },
+
+      { type: 'h2', text: 'Your Simple, Science-Backed Cure Plan' },
+      { type: 'ol', items: [
+        'Dry slowly and fully first. Don\'t jar wet buds. Curing doesn\'t fix a rushed dry.',
+        'Use airtight glass jars, filled about ¾ full, stored somewhere dark and cool (around 18–20°C / 64–68°F).',
+        'Put a cheap hygrometer in the jar. Aim for roughly 58–62% RH inside. If it climbs above about 65%, open the jar and let the buds breathe. Watch for musty smells.',
+        'Taste-test around weeks 1–3. The research suggests aroma peaks early. If you love loud terps, don\'t assume longer is always better.',
+        'After the cure, store for the long haul: dark, cool, airtight, buds whole (see our Dec 21 post on terpene storage).',
+        'Skip the potency myths. Curing is about smoothness, aroma, and safety, not making new THC.',
+      ] },
+      { type: 'p', text: 'The best way to grow is the one you choose for yourself. Now you can choose with the science on your side.' },
+      { type: 'p', text: 'Learn, grow, and share.' },
+      { type: 'p', text: 'Laws on growing and possessing cannabis vary a lot by location. Check your local regulations. This is educational content, not legal advice.' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources' },
+      { type: 'ol', items: [
+        'Huebner, D.S., et al. (2026). Postharvest Dynamics of Cannabinoids, Terpenes, and Photosynthetic Pigments in Cannabis sativa L. cv. Fedora 17. Plants, 15(23), 3724. https://doi.org/10.3390/plants15233724 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13861634/)',
+        'Baek, Y., et al. (2025). Postharvest Drying and Curing Affect Cannabinoid Contents and Microbial Levels in Industrial Hemp (Cannabis sativa L.). Plants, 14(3), 414. https://doi.org/10.3390/plants14030414 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11821007/)',
+        'Das, P.C., et al. (2022). Postharvest Operations of Cannabis and Their Effect on Cannabinoid Content: A Review. Bioengineering, 9(8), 364. https://www.mdpi.com/2306-5354/9/8/364',
+        'Punja, Z.K., et al. (2023). Total yeast and mold levels in high THC-containing cannabis inflorescences are influenced by genotype, environment, and pre- and post-harvest handling practices. Frontiers in Microbiology. https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1192035/full',
+      ] },
+    ],
+  },
+  {
     slug: 'uv-light-cannabis-thc-myth-science',
     title: 'Does UV Light Really Boost THC? What Peer-Reviewed Research (Including Dr. Bugbee\'s Lab) Actually Found',
     tag: 'Gear',
