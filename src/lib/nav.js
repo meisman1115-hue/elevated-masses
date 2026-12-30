@@ -6,6 +6,7 @@ export const navGroups = [
     label: 'Learn',
     links: [
       { label: 'Blog', to: '/blog', desc: 'Guides & troubleshooting' },
+      { label: 'Newsletter', to: '/newsletter', desc: 'Monthly MrGrowUrOwn issues' },
       { label: 'Tutorials', to: '/tutorials', desc: 'Companion planting & more' },
       { label: 'Recipes', to: '/recipes', desc: 'Infused & fresh-grown' },
       { label: 'Legal Map', to: '/legal-map', desc: 'Cannabis laws by region' },
