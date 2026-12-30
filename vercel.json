@@ -2,7 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     { "source": "/plant-ai", "destination": "/", "permanent": true },
-    { "source": "/plant-ai/", "destination": "/", "permanent": true }
+    { "source": "/plant-ai/", "destination": "/", "permanent": true },
+    { "source": "/recipes/infused-honey", "destination": "/blog/infused-honey-butter-why-honey-needs-fat-science-recipe", "permanent": true },
+    { "source": "/recipes/infused-honey/", "destination": "/blog/infused-honey-butter-why-honey-needs-fat-science-recipe", "permanent": true }
   ],
   "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
 }
