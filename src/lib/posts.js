@@ -4,6 +4,83 @@
 
 export const posts = [
   {
+    slug: 'infused-honey-butter-why-honey-needs-fat-science-recipe',
+    title: 'Why Honey Alone Won\'t Carry Your Cannabis (And the Infused Honey Butter That Will)',
+    tag: 'Recipes',
+    cover: '/blog/infused-honey-butter-why-honey-needs-fat-science-recipe.jpg',
+    excerpt: 'Honey is mostly sugar and water, with practically no fat, so cannabinoids have almost nothing to dissolve into. This post explains why infused honey underdelivers, then walks through a whipped infused honey butter you can dose by the teaspoon.',
+    readTime: '5 min',
+    date: 'Dec 30, 2026',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'Infused honey sounds like a dream. Golden, sweet, and great in tea.' },
+      { type: 'p', text: 'Here\'s the catch. Honey is a really bad ride for cannabinoids. Let\'s talk about why, and then make something that actually works: a whipped infused honey butter.' },
+
+      { type: 'h2', text: 'Why honey on its own underdelivers' },
+      { type: 'p', text: 'THC and CBD are lipophilic, which means "fat-loving." They dissolve in fats and oils. They do not dissolve in water or sugar.' },
+      { type: 'p', text: 'Honey is mostly sugars (fructose and glucose) plus some water, with practically no fat (da Silva et al., 2016, Food Chemistry). So when you steep flower straight into honey, the cannabinoids have nothing to dissolve into. You end up with flavored honey and plant bits.' },
+      { type: 'p', text: 'Fat also helps your body absorb what you eat. In a rat study, giving THC and CBD with lipids raised blood exposure about 2.5-fold for THC and 3-fold for CBD compared to a lipid-free version (Zgair et al., 2016). Honest caveat: that study was in rats, not people. But it lines up with the chemistry.' },
+      { type: 'p', text: 'So the fix is simple. Put the cannabinoids in butter first, then sweeten the butter with honey. Everybody wins, and there\'s that.' },
+
+      { type: 'h2', text: 'Step 1: Decarb (activate) your flower' },
+      { type: 'p', text: 'Raw flower mostly holds THCA, the acid form, which doesn\'t get you high. Heat knocks off a piece of the molecule (that\'s decarboxylation) and turns THCA into THC.' },
+      { type: 'p', text: 'In a controlled lab study, pure THCA converted cleanly to THC after 110°C (about 230°F) for 40 minutes. At hotter temperatures, THC peaked fast and then dropped off, possibly by evaporating (Wang et al., 2016).' },
+      { type: 'p', text: 'That study used a vacuum oven, not a kitchen oven. Home ovens swing hotter and cooler, so treat this as a starting point:' },
+      { type: 'ul', items: [
+        'Break up 1 gram of flower (no need to grind it to dust).',
+        'Spread it on parchment in a small oven-safe dish and cover it with foil.',
+        'Bake at 230–240°F for about 40 minutes. An oven thermometer helps a lot here.',
+      ] },
+
+      { type: 'h2', text: 'Step 2: Infuse the butter' },
+      { type: 'ul', items: [
+        'Melt ½ cup (1 stick) unsalted butter with ¼ cup water in a small saucepan. The water helps keep the butter from scorching.',
+        'Add the decarbed flower. Keep it on very low heat, below a simmer, for 1–2 hours, stirring now and then.',
+        'Strain through cheesecloth into a bowl. Don\'t squeeze too hard unless you like a grassy taste.',
+        'Chill it. The butter sets on top and the water separates underneath. Lift the butter off and toss the water.',
+      ] },
+      { type: 'p', text: 'Honest note: I couldn\'t find strong peer-reviewed data on the ideal home infusion time. Gentle, low heat is the cautious choice because the lab data shows THC degrading at higher heat.' },
+
+      { type: 'h2', text: 'Step 3: Whip the honey butter' },
+      { type: 'ul', items: [
+        'Let the infused butter soften to room temperature.',
+        'Whip it with ¼ cup honey and a pinch of flaky sea salt until it\'s fluffy, about 2–3 minutes with a hand mixer.',
+        'Optional: add a pinch of cinnamon or orange zest.',
+        'That makes about 12 tablespoons of spread. Store it in a labeled, sealed container in the fridge.',
+      ] },
+      { type: 'p', text: 'Spread it on warm toast, biscuits, or cornbread. Or stir a little into tea. The fat carries the THC, so the honey finally gets to do its job: taste good.' },
+
+      { type: 'h2', text: 'Dosing: estimate, then start low' },
+      { type: 'p', text: 'Here\'s the math, so you know the "why":' },
+      { type: 'ul', items: [
+        'Say your flower tests at 15% THCA. 1 g × 15% = 150 mg THCA.',
+        'THCA loses weight when it turns into THC (multiply by about 0.877). 150 × 0.877 ≈ 132 mg THC. That\'s the ceiling, not a promise, because some is always lost in decarb and straining.',
+        'Spread across 12 tablespoons, that\'s at most about 11 mg per tablespoon, or about 3.7 mg per teaspoon.',
+      ] },
+      { type: 'p', text: 'Start with one teaspoon. Why so small? Edibles kick in much more slowly than smoking. Inhaled THC peaks in about 20–30 minutes. Eaten THC can peak 2–4 hours later (Barrus et al., 2016, RTI Press). People get into trouble when they don\'t feel anything after an hour and take more. Wait the full window before deciding.' },
+      { type: 'p', text: 'People also respond very differently. That same review notes that 2.5 mg is enough for some people, while others need much more. Even professional labels are often off: a JAMA study found that only about 17% of edibles tested were accurately labeled (Vandrey et al., 2015). Home batches are estimates, so go slow.' },
+
+      { type: 'h2', text: 'Safety' },
+      { type: 'ul', items: [
+        'Label it clearly. It looks exactly like regular honey butter.',
+        'Keep it away from kids, pets, and unsuspecting houseguests.',
+        'Laws on making and having cannabis edibles vary a lot. Check your local regulations. This isn\'t legal advice.',
+      ] },
+      { type: 'p', text: 'Make it once, take notes, and adjust next time. The best way to grow is the one you choose for yourself, and the same goes for your kitchen. I want everyone to win.' },
+      { type: 'p', text: 'Learn, grow, and share.' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources' },
+      { type: 'ol', items: [
+        'Wang et al. (2016), Cannabis and Cannabinoid Research, "Decarboxylation Study of Acidic Cannabinoids": https://pmc.ncbi.nlm.nih.gov/articles/PMC5549281/',
+        'Zgair et al. (2016), "Dietary fats and pharmaceutical lipid excipients increase systemic exposure to orally administered cannabis" (rat study): https://pmc.ncbi.nlm.nih.gov/articles/PMC5009397/',
+        'Barrus et al. (2016), RTI Press, "Tasty THC: Promises and Challenges of Cannabis Edibles": https://pmc.ncbi.nlm.nih.gov/articles/PMC5260817/',
+        'Vandrey et al. (2015), JAMA, "Cannabinoid Dose and Label Accuracy in Edible Medical Cannabis Products": https://jamanetwork.com/journals/jama/fullarticle/2338239',
+        'da Silva et al. (2016), Food Chemistry, "Honey: Chemical composition, stability and authenticity": https://doi.org/10.1016/j.foodchem.2015.09.051',
+      ] },
+    ],
+  },
+  {
     slug: 'what-curing-actually-does-cannabis-science',
     title: 'What Does Curing Actually Do? New Peer-Reviewed Science on "The Cure"',
     tag: 'Post-Harvest',
