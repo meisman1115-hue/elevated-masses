@@ -29,31 +29,6 @@ export const recipes = [
     ],
   },
   {
-    slug: 'infused-honey',
-    type: 'infused',
-    title: 'Slow-Infused Honey',
-    cover: '/recipes/infused-honey.jpg',
-    excerpt: 'A gentle infusion for tea, toast, or drizzling — subtle and easy to dose.',
-    time: '4–6 hours',
-    difficulty: 'Easy',
-    yields: '1 cup',
-    dose: 'Effects are mild and gradual — start with a teaspoon.',
-    ingredients: [
-      '1 cup honey',
-      '3–5g decarboxylated flower',
-      'A small tea infuser or cheesecloth pouch',
-    ],
-    steps: [
-      'Place decarbed flower in a tea infuser or tied cheesecloth pouch.',
-      'Warm honey gently in a double boiler (never boil — it destroys the honey and the infusion).',
-      'Submerge the pouch and keep warm on the lowest heat for 4–6 hours.',
-      'Remove the pouch, jar the honey, and store at room temperature.',
-    ],
-    notes: [
-      { type: 'callout', text: 'Keep the temperature under 200°F the entire time. Low and slow is the whole trick here.' },
-    ],
-  },
-  {
     slug: 'cannabis-infused-sugar',
     type: 'infused',
     title: 'Cannabis-Infused Sugar',

@@ -1,5 +1,5 @@
 import { Suspense, lazy } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import { Loader2 } from 'lucide-react'
 import Layout from './components/Layout.jsx'
 import Home from './pages/Home.jsx'
@@ -51,6 +51,10 @@ export default function App() {
         <Route path="/forum/new" element={<NewThread />} />
         <Route path="/forum/:id" element={<ForumThread />} />
         <Route path="/recipes" element={<Recipes />} />
+        <Route
+          path="/recipes/infused-honey"
+          element={<Navigate to="/blog/infused-honey-butter-why-honey-needs-fat-science-recipe" replace />}
+        />
         <Route path="/recipes/:slug" element={<RecipePost />} />
         <Route path="/tutorials" element={<Tutorials />} />
         <Route path="/tutorials/:slug" element={<TutorialPost />} />
