@@ -4,6 +4,90 @@
 
 export const posts = [
   {
+    slug: 'is-12-12-the-best-flowering-light-schedule-photoperiod-science',
+    title: 'Is 12/12 Really the Best Flowering Schedule? What Peer-Reviewed Photoperiod Research Actually Shows',
+    tag: 'Gear',
+    cover: '/blog/is-12-12-the-best-flowering-light-schedule-photoperiod-science.jpg',
+    excerpt: 'For decades, "flip to 12/12" has been grow-room law. New peer-reviewed studies show that for some cultivars an extra hour of light can mean a lot more flower. Here\'s what the research says and where the catches are.',
+    readTime: '6 min',
+    date: 'Dec 31, 2026',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'Hey friends, MrGrowUrOwn here.' },
+      { type: 'p', text: 'Almost every grow guide tells you the same thing: when it\'s time to flower, flip your lights to 12/12. That\'s 12 hours on and 12 hours off.' },
+      { type: 'p', text: 'It works. But is it the best option? Or is it just the one we all copied from each other?' },
+      { type: 'p', text: 'Some scientists actually tested it, and the answer is more interesting than "because that\'s how it\'s done."' },
+
+      { type: 'h2', text: 'First, the why: how cannabis "knows" to flower' },
+      { type: 'p', text: 'Cannabis is a short-day plant. That means it starts flowering when the nights get long enough. Technically the plant measures the dark period, not the light.' },
+      { type: 'p', text: 'It measures it with light sensors called phytochromes. Think of them as tiny light switches inside the leaves. Light flips them to "daytime" mode. During a long, uninterrupted night they slowly flip back. A long enough night tells the plant that fall is coming and it\'s time to make flowers.' },
+      { type: 'p', text: 'The big question is how long that night has to be. The old rule says 12 hours. The research says it depends on the plant.' },
+
+      { type: 'h2', text: 'Study #1: One extra hour, a lot more flower' },
+      { type: 'p', text: 'In 2024, researchers at the University of Guelph (Ahrens, Llewellyn & Zheng, published in Plants) grew two THC-dominant cultivars, \'Incredible Milk\' and \'Gorilla Glue\', to harvest under white LEDs. Half got 12 hours of light and half got 13.' },
+      { type: 'p', text: 'That extra hour gave the plants about 8% more total daily light. (That total is called the DLI, or daily light integral: all the light a plant collects in a day.)' },
+      { type: 'p', text: 'Yield went up far more than that:' },
+      { type: 'ul', items: [
+        '35% more flower in Incredible Milk',
+        '50% more flower in Gorilla Glue',
+      ] },
+      { type: 'p', text: 'That\'s 4 to 6 times more than the extra light alone would predict. Cannabinoid concentrations under 13 hours were the same or higher. They didn\'t drop.' },
+      { type: 'p', text: 'Why would one hour do so much? The authors think the longer day gave the plants a stronger growth stretch in the first weeks of flower. That built a bigger frame for buds to fill.' },
+
+      { type: 'h3', text: 'The fine print (I promise to always show it to you)' },
+      { type: 'ul', items: [
+        'They tested only two cultivars in research growth chambers.',
+        'Under 13 hours, flowering started about 1.5 days later in Incredible Milk. Both cultivars also ripened more slowly (later pistil browning and amber trichomes).',
+        'Both groups were harvested when the 12-hour plants were ready. Slightly higher CBGA levels suggest the 13-hour Incredible Milk may have been a bit less mature, so it may not have reached its full potential yet.',
+      ] },
+
+      { type: 'h2', text: 'Study #2: Longer days help, but they can cost you THC' },
+      { type: 'p', text: 'A 2023 Australian study (Peterswald et al., also in Plants) went bigger. They tested three varieties under nine schedules: 10, 12 or 14 hours of light, with some plants switched partway through flower.' },
+      { type: 'p', text: 'What they found:' },
+      { type: 'ul', items: [
+        'Starting flower at 14 hours gave the highest flower yields in all three varieties.',
+        'But in the two THC varieties, staying at 14 hours the whole time significantly lowered THC concentration. In Hindu Kush, flower weight rose about 39% while THC concentration dropped about 40%. More bud, same total THC, so it was basically a wash.',
+        'In Northern Lights, starting at 14 hours and dropping to 12 midway through flower gave a net gain of about 50%.',
+        'In the high-CBD variety (Cannatonic), schedules that started at 14 hours raised total CBD yield by 50–100%.',
+      ] },
+      { type: 'p', text: 'The authors\' conclusion is worth quoting:' },
+      { type: 'quote', text: 'the assumption that 12/12 is optimal for all lines "is incorrect."' },
+
+      { type: 'h2', text: 'Study #3: Not every plant will flower on a long day' },
+      { type: 'p', text: 'Before you jump to 14 hours, here\'s a reality check. A 2021 study in HortScience (Zhang et al.) tested small tissue-culture cannabis plants under schedules from 12 to 16 hours. In that genotype, flowering was strongest at 12 and 13.2 hours and fell off after that.' },
+      { type: 'p', text: 'Translation: every cultivar has its own "critical night length." Some flower happily at 13 or even 14 hours of light. Others will just keep growing leaves.' },
+
+      { type: 'h2', text: 'Darkness matters, too (a Bugbee lab finding)' },
+      { type: 'p', text: 'Since flowering runs on night length, the night has to be truly dark. Dr. Bruce Bugbee\'s lab at Utah State (Kusuma, Westmoreland, Zhen & Bugbee, 2021, PLOS ONE) shined near-infrared LEDs, which are nearly invisible to us, on cannabis during its 12-hour night. Flowering was delayed by up to 12 days.' },
+      { type: 'p', text: 'Honest caveat: those light levels were far brighter than a little status light on your power strip. The real lesson is that the plant\'s sensors respond to light we can barely see. Keep the night dark.' },
+
+      { type: 'h2', text: 'So what should a home grower do?' },
+      { type: 'p', text: 'Here\'s how I\'d use this:' },
+      { type: 'ol', items: [
+        '12/12 is still a safe default. It works for nearly every photoperiod cultivar, and nothing in this research says it\'s wrong.',
+        'Curious? Test 13 hours on one plant or one cultivar. Watch whether it flowers on time and ripens all the way.',
+        'Harvest on ripeness, not the calendar. Longer days can slow maturity, so judge by the plant itself (pistils and trichomes).',
+        'Be careful with 14 hours on THC cultivars. In the Australian study, THC concentration dropped. If you try it, think about dropping back to 12 midway, the way the Northern Lights group did.',
+        'Lightproof your night. Seal tent leaks and cover bright indicator lights.',
+        'Keep notes. This is cultivar-specific science, and your own data on your own genetics is gold. Share it in the forum!',
+      ] },
+      { type: 'callout', text: 'A quick note: these studies used photoperiod-sensitive plants. Autoflowers don\'t run on night length, so this doesn\'t apply to them.' },
+      { type: 'p', text: 'The best way to grow is the one you choose for yourself. Now you can make that choice with real data instead of grow-shop tradition. And there\'s that.' },
+      { type: 'p', text: 'I want everyone to win. Tried something other than 12/12? Tell us how it went in the Elevated Masses forum.' },
+      { type: 'p', text: 'Learn, grow, and share.' },
+      { type: 'p', text: 'Growing rules vary by location. Always check your local regulations. This is educational content, not legal advice.' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources (peer-reviewed)' },
+      { type: 'ol', items: [
+        'Ahrens, Llewellyn & Zheng (2024), Plants 13(3):433, "Longer Photoperiod Substantially Increases Indoor-Grown Cannabis\' Yield and Quality: A Study of Two High-THC Cultivars Grown under 12 h vs. 13 h Days": https://www.mdpi.com/2223-7747/13/3/433',
+        'Peterswald et al. (2023), Plants 12(5):1061, "Moving Away from 12:12; the Effect of Different Photoperiods on Biomass Yield and Cannabinoids in Medicinal Cannabis": https://www.mdpi.com/2223-7747/12/5/1061',
+        'Zhang et al. (2021), HortScience 56(1):108, "Photoperiodic Response of In Vitro Cannabis sativa Plants": https://journals.ashs.org/hortsci/view/journals/hortsci/56/1/article-p108.xml',
+        'Kusuma, Westmoreland, Zhen & Bugbee (2021), PLOS ONE 16(7):e0255232, "Photons from NIR LEDs can delay flowering in short-day soybean and Cannabis": https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255232',
+      ] },
+    ],
+  },
+  {
     slug: 'infused-honey-butter-why-honey-needs-fat-science-recipe',
     title: 'Why Honey Alone Won\'t Carry Your Cannabis (And the Infused Honey Butter That Will)',
     tag: 'Recipes',
