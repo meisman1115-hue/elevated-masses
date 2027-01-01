@@ -4,6 +4,70 @@
 
 export const posts = [
   {
+    slug: 'bud-rot-moldy-cannabis-can-you-save-it-science',
+    title: 'Found Mold in Your Buds? What Peer-Reviewed Science Says About Bud Rot (And Why You Can\'t Just Wash It Off)',
+    tag: 'Post-Harvest',
+    cover: '/blog/bud-rot-moldy-cannabis-can-you-save-it-science.jpg',
+    excerpt: 'Bud rot can hide inside a bud that looks perfect on the outside. New peer-reviewed research shows where it starts, what actually prevents it, and why no home trick makes moldy flower safe again.',
+    readTime: '7 min',
+    date: 'Jan 1, 2027',
+    author: 'MrGrowUrOwn',
+    body: [
+      { type: 'p', text: 'You did everything right. You dried slow, you jarred carefully, you\'re ready to enjoy the harvest. Then you snap open a fat cola and... gray fuzz. Right in the middle.' },
+      { type: 'p', text: 'That\'s one of the worst feelings in growing. Let\'s talk about what\'s really going on, what the science says you can do about it, and the honest answer to "can I save it?"' },
+
+      { type: 'h2', text: 'Meet Bud Rot (Botrytis cinerea)' },
+      { type: 'p', text: 'Bud rot is mostly caused by a fungus called Botrytis cinerea, also known as gray mold. It\'s one of the most common diseases on cannabis flowers (Punja, 2021, Pest Management Science).' },
+      { type: 'p', text: 'Here\'s the sneaky part. It usually starts on the inside of the bud and works its way out. By the time you see it on the surface, the core has often been rotting for a while.' },
+
+      { type: 'h2', text: 'New Research: When and Where It Starts' },
+      { type: 'p', text: 'A 2025 peer-reviewed study from Simon Fraser University and a commercial greenhouse (Buirs, Lung & Punja, 2025, Canadian Journal of Plant Pathology) tracked bud rot through a 49-day flowering period. A few findings jumped out:' },
+      { type: 'ul', items: [
+        'Infection happens early, shows up late. Spores that landed on flowers on days 14, 21, or 28 of flowering caused the most disease. But visible fuzz didn\'t show up until about days 33–41, no matter when infection happened.',
+        'Big buds make their own weather. Inside 49-day-old buds, humidity was about 15% higher and temperature about 2.5°C (4.5°F) warmer than the surrounding air. A dense bud is like a sweaty sock inside a shoe: warm, damp, and still. That\'s mold heaven.',
+        'Airflow was the MVP. Better air circulation around the flowers cut bud rot by 66–92%. Some biological products (beneficial microbes like Trichoderma harzianum) also reduced disease in their trials.',
+      ] },
+      { type: 'p', text: 'Why this matters for post-harvest: mold that got in during flowering can come along for the ride into your drying room and your jars. Post-harvest can\'t undo what happened in flower, but it can stop things from getting worse.' },
+      { type: 'callout', text: 'Quick honesty note: this was a greenhouse study on specific genotypes. Your tent isn\'t a commercial greenhouse, but the physics (humidity + still air + dense tissue = mold) carries over.' },
+
+      { type: 'h2', text: 'Drying and Storage: Don\'t Feed the Fungus' },
+      { type: 'p', text: 'A peer-reviewed review on fungi in cannabis and hemp flowers (Gwinn, Leung, Stephens & Punja, 2023, Frontiers in Microbiology) makes a key point: how long you dry and how much moisture is left in the flower (water activity) has a big effect on mold levels. That\'s especially true for molds like Aspergillus and Penicillium that can handle fairly dry conditions.' },
+      { type: 'p', text: 'Storage method, time, and temperature matter too. (We went deep on water activity and curing in our curing post, so check that one out for the numbers.)' },
+
+      { type: 'h2', text: '"Can I Just Cut Around It? Or Wash It?"' },
+      { type: 'p', text: 'Here\'s where I have to be straight with you, because I want everyone to win, and that includes your lungs.' },
+      { type: 'p', text: '1. The mold you can see isn\'t the whole story. Fungi spread threads (mycelium) and spores beyond the visible fuzz. Cutting out the gray patch doesn\'t mean the rest of the bud is clean.' },
+      { type: 'p', text: '2. Some molds leave toxins behind. Certain fungi can make mycotoxins, which are toxic chemicals. The 2023 review notes that once mycotoxins are made, there are no proven technologies to remove or detoxify them from cannabis. Even flower that\'s been sterilized can still contain them.' },
+      { type: 'p', text: '3. Labs can kill mold, but it takes serious equipment. One study tested gamma irradiation, electron-beam (e-beam) irradiation, and cold plasma on medical cannabis flowers (Jerushalmi et al., 2020, Journal of Cannabis Research). All three cut yeast and mold counts by roughly 100,000x to 1,000,000x. Another study found standard gamma irradiation didn\'t change THC or CBD levels but did reduce some terpenes (Hazekamp, 2016, Frontiers in Pharmacology). That\'s industrial gear, not a kitchen trick. And remember point 2: killing mold doesn\'t remove toxins it already made.' },
+      { type: 'p', text: '4. "Bud washing" isn\'t a proven fix. I couldn\'t find peer-reviewed evidence that rinsing flower at home makes moldy bud safe to smoke. And adding water to buds gives any surviving fungus exactly what it wants. If you\'ve seen good research on it, send it my way. I\'ll happily read it.' },
+
+      { type: 'h2', text: 'Why It\'s a Big Deal for Some People' },
+      { type: 'p', text: 'The review collects case reports of serious lung infections (pulmonary aspergillosis) in cannabis users with weakened immune systems, including people with HIV, cancer, or organ transplants. Aspergillus fumigatus is the species most often involved.' },
+      { type: 'p', text: 'Most healthy adults won\'t have that kind of reaction, but you never know who you\'re sharing with. If anyone in your circle is immunocompromised, this matters even more.' },
+
+      { type: 'h2', text: 'The MrGrowUrOwn Game Plan' },
+      { type: 'ol', items: [
+        'Prevent it in flower. Keep air moving around and through the canopy. Don\'t let big colas sit in still, damp air. Defoliating to open up airflow is fair game.',
+        'Inspect at harvest. Gently open your biggest, densest buds. Look for gray or brown fuzz, mushy spots, or leaves that brown and wilt from the inside of the bud.',
+        'Remove and isolate. If you find rot, remove that bud (and nearby material) carefully so you don\'t spread spores to the rest of your harvest.',
+        'Dry and store with control. Controlled humidity and gentle airflow (never blasting buds directly) during the dry, and proper moisture before jarring.',
+        'When in doubt, toss it. There\'s no proven home method to make moldy flower safe. It hurts to throw buds away. A lung infection hurts more.',
+      ] },
+      { type: 'p', text: 'Cannabis laws vary a lot by location, so check your local regulations before growing or handling cannabis.' },
+      { type: 'p', text: 'The best way to grow is the one you choose for yourself, but nobody chooses to smoke mold. Keep the air moving, check your buds, and trust your eyes over your hopes. And there\'s that.' },
+      { type: 'p', text: 'Drafted with AI, reviewed by MrGrowUrOwn.' },
+
+      { type: 'h2', text: 'Sources' },
+      { type: 'ol', items: [
+        'Buirs, L., Lung, S., & Punja, Z. K. (2025). The epidemiology and management of Botrytis cinerea causing bud rot on greenhouse cultivated cannabis (Cannabis sativa L.). Canadian Journal of Plant Pathology, 47, 443–463. https://www.tandfonline.com/doi/full/10.1080/07060661.2025.2478250',
+        'Gwinn, K. D., Leung, M. C. K., Stephens, A. B., & Punja, Z. K. (2023). Fungal and mycotoxin contaminants in cannabis and hemp flowers: implications for consumer health and directions for further research. Frontiers in Microbiology, 14, 1278189. https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1278189/full',
+        'Jerushalmi, S., et al. (2020). Effects of cold plasma, gamma and e-beam irradiations on reduction of fungal colony forming unit levels in medical cannabis inflorescences. Journal of Cannabis Research. https://pubmed.ncbi.nlm.nih.gov/33526086/',
+        'Hazekamp, A. (2016). Evaluating the effects of gamma-irradiation for decontamination of medicinal cannabis. Frontiers in Pharmacology, 7, 108. https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2016.00108/full',
+        'Punja, Z. K. (2021). Emerging diseases of Cannabis sativa and sustainable management. Pest Management Science. https://scijournals.onlinelibrary.wiley.com/doi/full/10.1002/ps.6307',
+      ] },
+    ],
+  },
+  {
     slug: 'is-12-12-the-best-flowering-light-schedule-photoperiod-science',
     title: 'Is 12/12 Really the Best Flowering Schedule? What Peer-Reviewed Photoperiod Research Actually Shows',
     tag: 'Gear',
